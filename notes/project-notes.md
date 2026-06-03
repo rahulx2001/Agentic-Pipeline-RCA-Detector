@@ -9,3 +9,4 @@
 - 2026-06-03: docs: update notes on the RCA detector (7)
 - 2026-06-03: docs: update notes on the RCA detector (8)
 - 2026-06-03: docs: update notes on the RCA detector (9)
+- 2026-06-03: docs: update notes on the RCA detector (10)
