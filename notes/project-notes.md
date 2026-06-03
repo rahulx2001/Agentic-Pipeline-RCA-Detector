@@ -1,3 +1,4 @@
 # Project notes
 
 - 2026-06-03: docs: update notes on the RCA detector
+- 2026-06-03: docs: update notes on the RCA detector (2)
