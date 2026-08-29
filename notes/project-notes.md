@@ -88,3 +88,4 @@
 - 2026-08-29: docs: update notes on the RCA detector (2)
 - 2026-08-29: docs: update notes on the RCA detector (3)
 - 2026-08-29: docs: update notes on the RCA detector (4)
+- 2026-08-29: docs: update notes on the RCA detector (5)
