@@ -150,3 +150,4 @@
 - 2026-09-24: docs: update notes on the RCA detector (9)
 - 2026-09-24: docs: update notes on the RCA detector (10)
 - 2026-09-24: docs: update notes on the RCA detector (11)
+- 2026-09-24: docs: update notes on the RCA detector (12)
