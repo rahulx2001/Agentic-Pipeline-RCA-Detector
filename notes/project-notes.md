@@ -168,3 +168,4 @@
 - 2026-11-06: docs: update notes on the RCA detector (7)
 - 2026-11-06: docs: update notes on the RCA detector (8)
 - 2026-11-06: docs: update notes on the RCA detector (9)
+- 2026-11-06: docs: update notes on the RCA detector (10)
