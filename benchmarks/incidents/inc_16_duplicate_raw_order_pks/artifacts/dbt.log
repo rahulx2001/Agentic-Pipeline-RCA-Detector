@@ -1,0 +1,1529 @@
+
+
+============================== 16:10:36.859718 | c01a96f6-5728-4fab-bb26-8bac84e87505 ==============================
+16:10:36.859718 [info ] [MainThread]: Running with dbt=1.12.6
+16:10:36.861704 [debug] [MainThread]: running dbt with arguments {'introspect': 'True', 'warn_error': 'None', 'invocation_command': 'dbt --no-use-colors --log-path /var/folders/3g/45glb5cn1fq5zh7vn28ljmg80000gn/T/rca_gen_inc_16_dup_2fngqe53/project/logs build --project-dir /var/folders/3g/45glb5cn1fq5zh7vn28ljmg80000gn/T/rca_gen_inc_16_dup_2fngqe53/project --profiles-dir /var/folders/3g/45glb5cn1fq5zh7vn28ljmg80000gn/T/rca_gen_inc_16_dup_2fngqe53/profiles --target-path /var/folders/3g/45glb5cn1fq5zh7vn28ljmg80000gn/T/rca_gen_inc_16_dup_2fngqe53/project/target', 'maximum_seed_size_mib': '1', 'use_colors': 'False', 'no_print': 'None', 'target_path': '/var/folders/3g/45glb5cn1fq5zh7vn28ljmg80000gn/T/rca_gen_inc_16_dup_2fngqe53/project/target', 'use_experimental_parser': 'False', 'empty': 'False', 'quiet': 'False', 'profiles_dir': '/var/folders/3g/45glb5cn1fq5zh7vn28ljmg80000gn/T/rca_gen_inc_16_dup_2fngqe53/profiles', 'static_parser': 'True', 'log_format': 'default', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'cache_selected_only': 'False', 'debug': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'write_json': 'True', 'version_check': 'True', 'printer_width': '80', 'log_cache_events': 'False', 'partial_parse': 'False', 'send_anonymous_usage_stats': 'False', 'log_path': '/private/var/folders/3g/45glb5cn1fq5zh7vn28ljmg80000gn/T/rca_gen_inc_16_dup_2fngqe53/project/logs', 'fail_fast': 'False'}
+16:10:36.948208 [info ] [MainThread]: Registered adapter: postgres=1.11.0
+16:10:36.992179 [debug] [MainThread]: checksum: 47df3088cb427df3181a177bdb8974881d818ae42a39a2ac1408f73b07bb853a, vars: {}, profile: rca_ref, target: sandbox, version: 1.12.6
+16:10:36.992570 [debug] [MainThread]: Partial parsing not enabled
+16:10:37.636112 [debug] [MainThread]: Wrote artifact WritableManifest to /var/folders/3g/45glb5cn1fq5zh7vn28ljmg80000gn/T/rca_gen_inc_16_dup_2fngqe53/project/target/manifest.json
+16:10:37.637131 [debug] [MainThread]: Wrote artifact SemanticManifest to /var/folders/3g/45glb5cn1fq5zh7vn28ljmg80000gn/T/rca_gen_inc_16_dup_2fngqe53/project/target/semantic_manifest.json
+16:10:37.642545 [debug] [MainThread]: Wrote artifact OsiDocument to /var/folders/3g/45glb5cn1fq5zh7vn28ljmg80000gn/T/rca_gen_inc_16_dup_2fngqe53/project/target/osi_document.json
+16:10:37.653285 [info ] [MainThread]: Found 14 models, 32 data tests, 6 sources, 477 macros
+16:10:37.682657 [info ] [MainThread]: 
+16:10:37.682878 [info ] [MainThread]: Concurrency: 4 threads (target='sandbox')
+16:10:37.682998 [info ] [MainThread]: 
+16:10:37.683209 [debug] [MainThread]: Acquiring new postgres connection 'master'
+16:10:37.684979 [debug] [ThreadPool]: Acquiring new postgres connection 'list_inc_16_duplicate_raw_ea032340'
+16:10:37.706365 [debug] [ThreadPool]: Using postgres connection "list_inc_16_duplicate_raw_ea032340"
+16:10:37.708083 [debug] [ThreadPool]: On list_inc_16_duplicate_raw_ea032340: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "rca_ref", "target_name": "sandbox", "connection_name": "list_inc_16_duplicate_raw_ea032340"} */
+
+    select distinct nspname from pg_namespace
+  
+16:10:37.708209 [debug] [ThreadPool]: Opening a new connection, currently in state init
+16:10:37.720754 [debug] [ThreadPool]: SQL status: SELECT 5 in 0.013 seconds
+16:10:37.721336 [debug] [ThreadPool]: On list_inc_16_duplicate_raw_ea032340: Close
+16:10:37.721645 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_inc_16_duplicate_raw_ea032340, now create_inc_16_duplicate_raw_ea032340_analytics)
+16:10:37.721831 [debug] [ThreadPool]: Creating schema "database: "inc_16_duplicate_raw_ea032340"
+schema: "analytics"
+"
+16:10:37.723532 [debug] [ThreadPool]: Using postgres connection "create_inc_16_duplicate_raw_ea032340_analytics"
+16:10:37.723660 [debug] [ThreadPool]: On create_inc_16_duplicate_raw_ea032340_analytics: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "rca_ref", "target_name": "sandbox", "connection_name": "create_inc_16_duplicate_raw_ea032340_analytics"} */
+create schema if not exists "analytics"
+16:10:37.723781 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+16:10:37.726057 [debug] [ThreadPool]: SQL status: CREATE SCHEMA in 0.002 seconds
+16:10:37.726499 [debug] [ThreadPool]: On create_inc_16_duplicate_raw_ea032340_analytics: COMMIT
+16:10:37.726616 [debug] [ThreadPool]: Using postgres connection "create_inc_16_duplicate_raw_ea032340_analytics"
+16:10:37.726719 [debug] [ThreadPool]: On create_inc_16_duplicate_raw_ea032340_analytics: COMMIT
+16:10:37.726928 [debug] [ThreadPool]: SQL status: COMMIT in 0.000 seconds
+16:10:37.727028 [debug] [ThreadPool]: On create_inc_16_duplicate_raw_ea032340_analytics: Close
+16:10:37.727753 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_inc_16_duplicate_raw_ea032340_analytics, now list_inc_16_duplicate_raw_ea032340_analytics)
+16:10:37.729708 [debug] [ThreadPool]: Using postgres connection "list_inc_16_duplicate_raw_ea032340_analytics"
+16:10:37.729864 [debug] [ThreadPool]: On list_inc_16_duplicate_raw_ea032340_analytics: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "rca_ref", "target_name": "sandbox", "connection_name": "list_inc_16_duplicate_raw_ea032340_analytics"} */
+select
+      'inc_16_duplicate_raw_ea032340' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'analytics'
+    union all
+    select
+      'inc_16_duplicate_raw_ea032340' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'analytics'
+    union all
+    select
+      'inc_16_duplicate_raw_ea032340' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'analytics'
+    union all
+    select distinct
+     'inc_16_duplicate_raw_ea032340' as database,
+     proname as name,
+     ns.nspname as schema,
+     'function' as type
+    from pg_proc
+     join pg_namespace as ns on pronamespace = ns.oid
+    where ns.nspname ilike 'analytics'
+  
+16:10:37.729986 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+16:10:37.733873 [debug] [ThreadPool]: SQL status: SELECT 0 in 0.004 seconds
+16:10:37.734309 [debug] [ThreadPool]: On list_inc_16_duplicate_raw_ea032340_analytics: ROLLBACK
+16:10:37.734496 [debug] [ThreadPool]: On list_inc_16_duplicate_raw_ea032340_analytics: Close
+16:10:37.735970 [debug] [MainThread]: Using postgres connection "master"
+16:10:37.736142 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "rca_ref", "target_name": "sandbox", "connection_name": "master"} */
+select distinct
+        dependent_namespace.nspname as dependent_schema,
+        dependent_class.relname as dependent_name,
+        referenced_namespace.nspname as referenced_schema,
+        referenced_class.relname as referenced_name
+
+    -- Query for views: views are entries in pg_class with an entry in pg_rewrite, but we avoid
+    -- a seq scan on pg_rewrite by leveraging the fact there is an "internal" row in pg_depend for
+    -- the view...
+    from pg_class as dependent_class
+    join pg_namespace as dependent_namespace on dependent_namespace.oid = dependent_class.relnamespace
+    join pg_depend as dependent_depend on dependent_depend.refobjid = dependent_class.oid
+        and dependent_depend.classid = 'pg_rewrite'::regclass
+        and dependent_depend.refclassid = 'pg_class'::regclass
+        and dependent_depend.deptype = 'i'
+
+    -- ... and via pg_depend (that has a row per column, hence the need for "distinct" above, and
+    -- making sure to exclude the internal row to avoid a view appearing to depend on itself)...
+    join pg_depend as joining_depend on joining_depend.objid = dependent_depend.objid
+        and joining_depend.classid = 'pg_rewrite'::regclass
+        and joining_depend.refclassid = 'pg_class'::regclass
+        and joining_depend.refobjid != dependent_depend.refobjid
+
+    -- ... we can find the tables they query from in pg_class, but excluding system tables. Note we
+    -- don't need need to exclude _dependent_ system tables, because they only query from other
+    -- system tables, and so are automatically excluded by excluding _referenced_ system tables
+    join pg_class as referenced_class on referenced_class.oid = joining_depend.refobjid
+    join pg_namespace as referenced_namespace on referenced_namespace.oid = referenced_class.relnamespace
+        and referenced_namespace.nspname != 'information_schema'
+        and referenced_namespace.nspname not like 'pg\_%'
+
+    order by
+        dependent_schema, dependent_name, referenced_schema, referenced_name;
+16:10:37.736382 [debug] [MainThread]: Opening a new connection, currently in state init
+16:10:37.740026 [debug] [MainThread]: SQL status: SELECT 0 in 0.004 seconds
+16:10:37.740489 [debug] [MainThread]: On master: ROLLBACK
+16:10:37.740684 [debug] [MainThread]: On master: COMMIT
+16:10:37.740790 [debug] [MainThread]: Using postgres connection "master"
+16:10:37.740889 [debug] [MainThread]: On master: COMMIT
+16:10:37.741104 [debug] [MainThread]: SQL status: COMMIT in 0.000 seconds
+16:10:37.741206 [debug] [MainThread]: On master: Close
+16:10:37.742158 [debug] [Thread-1 (]: Began running node model.commerce_analytics.stg_orders
+16:10:37.742314 [debug] [Thread-2 (]: Began running node model.commerce_analytics.stg_payments
+16:10:37.742457 [debug] [Thread-3 (]: Began running node model.commerce_analytics.stg_refunds
+16:10:37.742750 [debug] [Thread-4 (]: Began running node model.commerce_analytics.stg_shipments
+16:10:37.742643 [info ] [Thread-1 (]: 1 of 46 START sql view model analytics.stg_orders .............................. [RUN]
+16:10:37.742960 [info ] [Thread-2 (]: 2 of 46 START sql view model analytics.stg_payments ............................ [RUN]
+16:10:37.743145 [info ] [Thread-3 (]: 3 of 46 START sql view model analytics.stg_refunds ............................. [RUN]
+16:10:37.743311 [info ] [Thread-4 (]: 4 of 46 START sql view model analytics.stg_shipments ........................... [RUN]
+16:10:37.743477 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_inc_16_duplicate_raw_ea032340_analytics, now model.commerce_analytics.stg_orders)
+16:10:37.743659 [debug] [Thread-2 (]: Acquiring new postgres connection 'model.commerce_analytics.stg_payments'
+16:10:37.743830 [debug] [Thread-3 (]: Acquiring new postgres connection 'model.commerce_analytics.stg_refunds'
+16:10:37.743992 [debug] [Thread-4 (]: Acquiring new postgres connection 'model.commerce_analytics.stg_shipments'
+16:10:37.744120 [debug] [Thread-1 (]: Began compiling node model.commerce_analytics.stg_orders
+16:10:37.744245 [debug] [Thread-2 (]: Began compiling node model.commerce_analytics.stg_payments
+16:10:37.744367 [debug] [Thread-3 (]: Began compiling node model.commerce_analytics.stg_refunds
+16:10:37.744487 [debug] [Thread-4 (]: Began compiling node model.commerce_analytics.stg_shipments
+16:10:37.746795 [debug] [Thread-1 (]: Writing injected SQL for node "model.commerce_analytics.stg_orders"
+16:10:37.747376 [debug] [Thread-2 (]: Writing injected SQL for node "model.commerce_analytics.stg_payments"
+16:10:37.747973 [debug] [Thread-3 (]: Writing injected SQL for node "model.commerce_analytics.stg_refunds"
+16:10:37.748487 [debug] [Thread-4 (]: Writing injected SQL for node "model.commerce_analytics.stg_shipments"
+16:10:37.749055 [debug] [Thread-4 (]: Began executing node model.commerce_analytics.stg_shipments
+16:10:37.749215 [debug] [Thread-2 (]: Began executing node model.commerce_analytics.stg_payments
+16:10:37.749330 [debug] [Thread-3 (]: Began executing node model.commerce_analytics.stg_refunds
+16:10:37.755486 [debug] [Thread-1 (]: Began executing node model.commerce_analytics.stg_orders
+16:10:37.763910 [debug] [Thread-2 (]: Writing runtime sql for node "model.commerce_analytics.stg_payments"
+16:10:37.764106 [debug] [Thread-4 (]: Writing runtime sql for node "model.commerce_analytics.stg_shipments"
+16:10:37.765134 [debug] [Thread-3 (]: Writing runtime sql for node "model.commerce_analytics.stg_refunds"
+16:10:37.766105 [debug] [Thread-1 (]: Writing runtime sql for node "model.commerce_analytics.stg_orders"
+16:10:37.766665 [debug] [Thread-3 (]: Using postgres connection "model.commerce_analytics.stg_refunds"
+16:10:37.766839 [debug] [Thread-3 (]: On model.commerce_analytics.stg_refunds: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "rca_ref", "target_name": "sandbox", "node_id": "model.commerce_analytics.stg_refunds"} */
+
+  create view "inc_16_duplicate_raw_ea032340"."analytics"."stg_refunds__dbt_tmp"
+    
+    
+  as (
+    with source as (
+    select * from "inc_16_duplicate_raw_ea032340"."raw"."refunds"
+)
+
+select
+    refund_id,
+    order_id,
+    refund_cents::bigint as refund_cents,
+    lower(trim(reason)) as refund_reason,
+    refunded_at::timestamp as refunded_at
+from source
+  );
+16:10:37.767001 [debug] [Thread-4 (]: Using postgres connection "model.commerce_analytics.stg_shipments"
+16:10:37.767135 [debug] [Thread-2 (]: Using postgres connection "model.commerce_analytics.stg_payments"
+16:10:37.767251 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+16:10:37.767409 [debug] [Thread-4 (]: On model.commerce_analytics.stg_shipments: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "rca_ref", "target_name": "sandbox", "node_id": "model.commerce_analytics.stg_shipments"} */
+
+  create view "inc_16_duplicate_raw_ea032340"."analytics"."stg_shipments__dbt_tmp"
+    
+    
+  as (
+    with source as (
+    select * from "inc_16_duplicate_raw_ea032340"."raw"."shipments"
+)
+
+select
+    shipment_id,
+    order_id,
+    lower(trim(carrier)) as carrier,
+    shipping_cost_cents::bigint as shipping_cost_cents,
+    shipped_at::timestamp as shipped_at
+from source
+  );
+16:10:37.767564 [debug] [Thread-1 (]: Using postgres connection "model.commerce_analytics.stg_orders"
+16:10:37.767688 [debug] [Thread-2 (]: On model.commerce_analytics.stg_payments: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "rca_ref", "target_name": "sandbox", "node_id": "model.commerce_analytics.stg_payments"} */
+
+  create view "inc_16_duplicate_raw_ea032340"."analytics"."stg_payments__dbt_tmp"
+    
+    
+  as (
+    with source as (
+    select * from "inc_16_duplicate_raw_ea032340"."raw"."payments"
+)
+
+select
+    payment_id,
+    order_id,
+    lower(trim(payment_method)) as payment_method,
+    lower(trim(payment_status)) as payment_status,
+    amount_cents::bigint as amount_cents,
+    paid_at::timestamp as paid_at
+from source
+  );
+16:10:37.767870 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+16:10:37.768006 [debug] [Thread-1 (]: On model.commerce_analytics.stg_orders: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "rca_ref", "target_name": "sandbox", "node_id": "model.commerce_analytics.stg_orders"} */
+
+  create view "inc_16_duplicate_raw_ea032340"."analytics"."stg_orders__dbt_tmp"
+    
+    
+  as (
+    with source as (
+    select * from "inc_16_duplicate_raw_ea032340"."raw"."orders"
+)
+
+select
+    order_id,
+    user_id,
+    order_ts::timestamp as order_ts,
+    (order_ts::timestamp)::date as order_date,
+    lower(trim(status)) as order_status,
+    subtotal_cents::bigint as subtotal_cents,
+    discount_cents::bigint as discount_cents,
+    (subtotal_cents - discount_cents)::bigint as net_order_cents,
+    round(discount_cents::numeric / nullif(subtotal_cents::numeric, 0), 4) as discount_rate,
+    upper(trim(currency)) as currency
+from source
+  );
+16:10:37.768141 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+16:10:37.768299 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+16:10:37.771268 [debug] [Thread-3 (]: SQL status: CREATE VIEW in 0.004 seconds
+16:10:37.771432 [debug] [Thread-4 (]: SQL status: CREATE VIEW in 0.004 seconds
+16:10:37.773607 [debug] [Thread-3 (]: Using postgres connection "model.commerce_analytics.stg_refunds"
+16:10:37.773764 [debug] [Thread-1 (]: SQL status: CREATE VIEW in 0.005 seconds
+16:10:37.773905 [debug] [Thread-2 (]: SQL status: CREATE VIEW in 0.006 seconds
+16:10:37.774706 [debug] [Thread-4 (]: Using postgres connection "model.commerce_analytics.stg_shipments"
+16:10:37.774842 [debug] [Thread-3 (]: On model.commerce_analytics.stg_refunds: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "rca_ref", "target_name": "sandbox", "node_id": "model.commerce_analytics.stg_refunds"} */
+alter table "inc_16_duplicate_raw_ea032340"."analytics"."stg_refunds__dbt_tmp" rename to "stg_refunds"
+16:10:37.775600 [debug] [Thread-1 (]: Using postgres connection "model.commerce_analytics.stg_orders"
+16:10:37.776321 [debug] [Thread-2 (]: Using postgres connection "model.commerce_analytics.stg_payments"
+16:10:37.776458 [debug] [Thread-4 (]: On model.commerce_analytics.stg_shipments: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "rca_ref", "target_name": "sandbox", "node_id": "model.commerce_analytics.stg_shipments"} */
+alter table "inc_16_duplicate_raw_ea032340"."analytics"."stg_shipments__dbt_tmp" rename to "stg_shipments"
+16:10:37.776601 [debug] [Thread-1 (]: On model.commerce_analytics.stg_orders: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "rca_ref", "target_name": "sandbox", "node_id": "model.commerce_analytics.stg_orders"} */
+alter table "inc_16_duplicate_raw_ea032340"."analytics"."stg_orders__dbt_tmp" rename to "stg_orders"
+16:10:37.776735 [debug] [Thread-2 (]: On model.commerce_analytics.stg_payments: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "rca_ref", "target_name": "sandbox", "node_id": "model.commerce_analytics.stg_payments"} */
+alter table "inc_16_duplicate_raw_ea032340"."analytics"."stg_payments__dbt_tmp" rename to "stg_payments"
+16:10:37.776861 [debug] [Thread-3 (]: SQL status: ALTER TABLE in 0.000 seconds
+16:10:37.782693 [debug] [Thread-3 (]: On model.commerce_analytics.stg_refunds: COMMIT
+16:10:37.782845 [debug] [Thread-4 (]: SQL status: ALTER TABLE in 0.006 seconds
+16:10:37.782970 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.006 seconds
+16:10:37.783089 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.006 seconds
+16:10:37.783209 [debug] [Thread-3 (]: Using postgres connection "model.commerce_analytics.stg_refunds"
+16:10:37.783764 [debug] [Thread-4 (]: On model.commerce_analytics.stg_shipments: COMMIT
+16:10:37.784284 [debug] [Thread-1 (]: On model.commerce_analytics.stg_orders: COMMIT
+16:10:37.784788 [debug] [Thread-2 (]: On model.commerce_analytics.stg_payments: COMMIT
+16:10:37.784910 [debug] [Thread-3 (]: On model.commerce_analytics.stg_refunds: COMMIT
+16:10:37.785029 [debug] [Thread-4 (]: Using postgres connection "model.commerce_analytics.stg_shipments"
+16:10:37.785144 [debug] [Thread-1 (]: Using postgres connection "model.commerce_analytics.stg_orders"
+16:10:37.785258 [debug] [Thread-2 (]: Using postgres connection "model.commerce_analytics.stg_payments"
+16:10:37.785389 [debug] [Thread-4 (]: On model.commerce_analytics.stg_shipments: COMMIT
+16:10:37.785515 [debug] [Thread-1 (]: On model.commerce_analytics.stg_orders: COMMIT
+16:10:37.785634 [debug] [Thread-2 (]: On model.commerce_analytics.stg_payments: COMMIT
+16:10:37.785758 [debug] [Thread-3 (]: SQL status: COMMIT in 0.000 seconds
+16:10:37.787634 [debug] [Thread-3 (]: Applying DROP to: "inc_16_duplicate_raw_ea032340"."analytics"."stg_refunds__dbt_backup"
+16:10:37.787770 [debug] [Thread-1 (]: SQL status: COMMIT in 0.002 seconds
+16:10:37.789422 [debug] [Thread-3 (]: Using postgres connection "model.commerce_analytics.stg_refunds"
+16:10:37.789553 [debug] [Thread-2 (]: SQL status: COMMIT in 0.004 seconds
+16:10:37.789676 [debug] [Thread-4 (]: SQL status: COMMIT in 0.004 seconds
+16:10:37.790207 [debug] [Thread-1 (]: Applying DROP to: "inc_16_duplicate_raw_ea032340"."analytics"."stg_orders__dbt_backup"
+16:10:37.790338 [debug] [Thread-3 (]: On model.commerce_analytics.stg_refunds: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "rca_ref", "target_name": "sandbox", "node_id": "model.commerce_analytics.stg_refunds"} */
+drop view if exists "inc_16_duplicate_raw_ea032340"."analytics"."stg_refunds__dbt_backup" cascade
+16:10:37.790833 [debug] [Thread-2 (]: Applying DROP to: "inc_16_duplicate_raw_ea032340"."analytics"."stg_payments__dbt_backup"
+16:10:37.791322 [debug] [Thread-4 (]: Applying DROP to: "inc_16_duplicate_raw_ea032340"."analytics"."stg_shipments__dbt_backup"
+16:10:37.791607 [debug] [Thread-1 (]: Using postgres connection "model.commerce_analytics.stg_orders"
+16:10:37.791908 [debug] [Thread-2 (]: Using postgres connection "model.commerce_analytics.stg_payments"
+16:10:37.792029 [debug] [Thread-3 (]: SQL status: DROP VIEW in 0.000 seconds
+16:10:37.792303 [debug] [Thread-4 (]: Using postgres connection "model.commerce_analytics.stg_shipments"
+16:10:37.792432 [debug] [Thread-1 (]: On model.commerce_analytics.stg_orders: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "rca_ref", "target_name": "sandbox", "node_id": "model.commerce_analytics.stg_orders"} */
+drop view if exists "inc_16_duplicate_raw_ea032340"."analytics"."stg_orders__dbt_backup" cascade
+16:10:37.792559 [debug] [Thread-2 (]: On model.commerce_analytics.stg_payments: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "rca_ref", "target_name": "sandbox", "node_id": "model.commerce_analytics.stg_payments"} */
+drop view if exists "inc_16_duplicate_raw_ea032340"."analytics"."stg_payments__dbt_backup" cascade
+16:10:37.793407 [debug] [Thread-3 (]: On model.commerce_analytics.stg_refunds: Close
+16:10:37.793545 [debug] [Thread-4 (]: On model.commerce_analytics.stg_shipments: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "rca_ref", "target_name": "sandbox", "node_id": "model.commerce_analytics.stg_shipments"} */
+drop view if exists "inc_16_duplicate_raw_ea032340"."analytics"."stg_shipments__dbt_backup" cascade
+16:10:37.793972 [debug] [Thread-2 (]: SQL status: DROP VIEW in 0.000 seconds
+16:10:37.794166 [debug] [Thread-4 (]: SQL status: DROP VIEW in 0.000 seconds
+16:10:37.794620 [debug] [Thread-2 (]: On model.commerce_analytics.stg_payments: Close
+16:10:37.794907 [debug] [Thread-1 (]: SQL status: DROP VIEW in 0.001 seconds
+16:10:37.795377 [debug] [Thread-4 (]: On model.commerce_analytics.stg_shipments: Close
+16:10:37.795840 [debug] [Thread-1 (]: On model.commerce_analytics.stg_orders: Close
+16:10:37.796138 [info ] [Thread-3 (]: 3 of 46 OK created sql view model analytics.stg_refunds ........................ [CREATE VIEW in 0.05s]
+16:10:37.796333 [info ] [Thread-2 (]: 2 of 46 OK created sql view model analytics.stg_payments ....................... [CREATE VIEW in 0.05s]
+16:10:37.796581 [info ] [Thread-4 (]: 4 of 46 OK created sql view model analytics.stg_shipments ...................... [CREATE VIEW in 0.05s]
+16:10:37.796810 [info ] [Thread-1 (]: 1 of 46 OK created sql view model analytics.stg_orders ......................... [CREATE VIEW in 0.05s]
+16:10:37.797087 [debug] [Thread-3 (]: Finished running node model.commerce_analytics.stg_refunds
+16:10:37.797294 [debug] [Thread-2 (]: Finished running node model.commerce_analytics.stg_payments
+16:10:37.797467 [debug] [Thread-4 (]: Finished running node model.commerce_analytics.stg_shipments
+16:10:37.797632 [debug] [Thread-1 (]: Finished running node model.commerce_analytics.stg_orders
+16:10:37.797785 [debug] [Thread-3 (]: Began running node model.commerce_analytics.stg_subscriptions
+16:10:37.797972 [debug] [Thread-2 (]: Began running node model.commerce_analytics.stg_users
+16:10:37.798193 [debug] [Thread-4 (]: Began running node test.commerce_analytics.not_null_stg_refunds_refund_id.e885f4bdde
+16:10:37.798379 [debug] [Thread-1 (]: Began running node test.commerce_analytics.unique_stg_refunds_refund_id.eec3c63081
+16:10:37.798578 [info ] [Thread-3 (]: 5 of 46 START sql view model analytics.stg_subscriptions ....................... [RUN]
+16:10:37.798792 [info ] [Thread-2 (]: 6 of 46 START sql view model analytics.stg_users ............................... [RUN]
+16:10:37.798946 [info ] [Thread-4 (]: 7 of 46 START test not_null_stg_refunds_refund_id .............................. [RUN]
+16:10:37.799095 [info ] [Thread-1 (]: 8 of 46 START test unique_stg_refunds_refund_id ................................ [RUN]
+16:10:37.799262 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly model.commerce_analytics.stg_refunds, now model.commerce_analytics.stg_subscriptions)
+16:10:37.799410 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.commerce_analytics.stg_payments, now model.commerce_analytics.stg_users)
+16:10:37.799555 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly model.commerce_analytics.stg_shipments, now test.commerce_analytics.not_null_stg_refunds_refund_id.e885f4bdde)
+16:10:37.799707 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.commerce_analytics.stg_orders, now test.commerce_analytics.unique_stg_refunds_refund_id.eec3c63081)
+16:10:37.799844 [debug] [Thread-3 (]: Began compiling node model.commerce_analytics.stg_subscriptions
+16:10:37.799971 [debug] [Thread-2 (]: Began compiling node model.commerce_analytics.stg_users
+16:10:37.800092 [debug] [Thread-4 (]: Began compiling node test.commerce_analytics.not_null_stg_refunds_refund_id.e885f4bdde
+16:10:37.800218 [debug] [Thread-1 (]: Began compiling node test.commerce_analytics.unique_stg_refunds_refund_id.eec3c63081
+16:10:37.800878 [debug] [Thread-3 (]: Writing injected SQL for node "model.commerce_analytics.stg_subscriptions"
+16:10:37.801548 [debug] [Thread-2 (]: Writing injected SQL for node "model.commerce_analytics.stg_users"
+16:10:37.805273 [debug] [Thread-4 (]: Writing injected SQL for node "test.commerce_analytics.not_null_stg_refunds_refund_id.e885f4bdde"
+16:10:37.808068 [debug] [Thread-1 (]: Writing injected SQL for node "test.commerce_analytics.unique_stg_refunds_refund_id.eec3c63081"
+16:10:37.808392 [debug] [Thread-2 (]: Began executing node model.commerce_analytics.stg_users
+16:10:37.808526 [debug] [Thread-3 (]: Began executing node model.commerce_analytics.stg_subscriptions
+16:10:37.810135 [debug] [Thread-2 (]: Writing runtime sql for node "model.commerce_analytics.stg_users"
+16:10:37.811138 [debug] [Thread-3 (]: Writing runtime sql for node "model.commerce_analytics.stg_subscriptions"
+16:10:37.811311 [debug] [Thread-4 (]: Began executing node test.commerce_analytics.not_null_stg_refunds_refund_id.e885f4bdde
+16:10:37.811468 [debug] [Thread-1 (]: Began executing node test.commerce_analytics.unique_stg_refunds_refund_id.eec3c63081
+16:10:37.817495 [debug] [Thread-4 (]: Writing runtime sql for node "test.commerce_analytics.not_null_stg_refunds_refund_id.e885f4bdde"
+16:10:37.818160 [debug] [Thread-1 (]: Writing runtime sql for node "test.commerce_analytics.unique_stg_refunds_refund_id.eec3c63081"
+16:10:37.818373 [debug] [Thread-3 (]: Using postgres connection "model.commerce_analytics.stg_subscriptions"
+16:10:37.818515 [debug] [Thread-2 (]: Using postgres connection "model.commerce_analytics.stg_users"
+16:10:37.818672 [debug] [Thread-3 (]: On model.commerce_analytics.stg_subscriptions: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "rca_ref", "target_name": "sandbox", "node_id": "model.commerce_analytics.stg_subscriptions"} */
+
+  create view "inc_16_duplicate_raw_ea032340"."analytics"."stg_subscriptions__dbt_tmp"
+    
+    
+  as (
+    with source as (
+    select * from "inc_16_duplicate_raw_ea032340"."raw"."subscriptions"
+)
+
+select
+    subscription_id,
+    user_id,
+    monthly_price_cents::bigint as monthly_price_cents,
+    started_at::timestamp as started_at,
+    lower(trim(sub_status)) as sub_status
+from source
+  );
+16:10:37.818821 [debug] [Thread-2 (]: On model.commerce_analytics.stg_users: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "rca_ref", "target_name": "sandbox", "node_id": "model.commerce_analytics.stg_users"} */
+
+  create view "inc_16_duplicate_raw_ea032340"."analytics"."stg_users__dbt_tmp"
+    
+    
+  as (
+    with source as (
+    select * from "inc_16_duplicate_raw_ea032340"."raw"."users"
+)
+
+select
+    user_id,
+    lower(trim(email)) as email,
+    signup_date::date as signup_date,
+    upper(trim(country_code)) as country_code,
+    lower(trim(plan_tier)) as plan_tier
+from source
+  );
+16:10:37.818977 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+16:10:37.819113 [debug] [Thread-4 (]: Using postgres connection "test.commerce_analytics.not_null_stg_refunds_refund_id.e885f4bdde"
+16:10:37.819238 [debug] [Thread-1 (]: Using postgres connection "test.commerce_analytics.unique_stg_refunds_refund_id.eec3c63081"
+16:10:37.819359 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+16:10:37.819544 [debug] [Thread-4 (]: On test.commerce_analytics.not_null_stg_refunds_refund_id.e885f4bdde: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "rca_ref", "target_name": "sandbox", "node_id": "test.commerce_analytics.not_null_stg_refunds_refund_id.e885f4bdde"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select refund_id
+from "inc_16_duplicate_raw_ea032340"."analytics"."stg_refunds"
+where refund_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+16:10:37.819679 [debug] [Thread-1 (]: On test.commerce_analytics.unique_stg_refunds_refund_id.eec3c63081: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "rca_ref", "target_name": "sandbox", "node_id": "test.commerce_analytics.unique_stg_refunds_refund_id.eec3c63081"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    refund_id as unique_field,
+    count(*) as n_records
+
+from "inc_16_duplicate_raw_ea032340"."analytics"."stg_refunds"
+where refund_id is not null
+group by refund_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+16:10:37.819835 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+16:10:37.819953 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+16:10:37.822671 [debug] [Thread-3 (]: SQL status: CREATE VIEW in 0.004 seconds
+16:10:37.823552 [debug] [Thread-3 (]: Using postgres connection "model.commerce_analytics.stg_subscriptions"
+16:10:37.823689 [debug] [Thread-2 (]: SQL status: CREATE VIEW in 0.004 seconds
+16:10:37.823832 [debug] [Thread-3 (]: On model.commerce_analytics.stg_subscriptions: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "rca_ref", "target_name": "sandbox", "node_id": "model.commerce_analytics.stg_subscriptions"} */
+alter table "inc_16_duplicate_raw_ea032340"."analytics"."stg_subscriptions__dbt_tmp" rename to "stg_subscriptions"
+16:10:37.823953 [debug] [Thread-4 (]: SQL status: SELECT 1 in 0.004 seconds
+16:10:37.824625 [debug] [Thread-2 (]: Using postgres connection "model.commerce_analytics.stg_users"
+16:10:37.824810 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.005 seconds
+16:10:37.826128 [debug] [Thread-4 (]: On test.commerce_analytics.not_null_stg_refunds_refund_id.e885f4bdde: ROLLBACK
+16:10:37.826269 [debug] [Thread-3 (]: SQL status: ALTER TABLE in 0.001 seconds
+16:10:37.826396 [debug] [Thread-2 (]: On model.commerce_analytics.stg_users: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "rca_ref", "target_name": "sandbox", "node_id": "model.commerce_analytics.stg_users"} */
+alter table "inc_16_duplicate_raw_ea032340"."analytics"."stg_users__dbt_tmp" rename to "stg_users"
+16:10:37.826858 [debug] [Thread-1 (]: On test.commerce_analytics.unique_stg_refunds_refund_id.eec3c63081: ROLLBACK
+16:10:37.827508 [debug] [Thread-3 (]: On model.commerce_analytics.stg_subscriptions: COMMIT
+16:10:37.827647 [debug] [Thread-4 (]: On test.commerce_analytics.not_null_stg_refunds_refund_id.e885f4bdde: Close
+16:10:37.827800 [debug] [Thread-3 (]: Using postgres connection "model.commerce_analytics.stg_subscriptions"
+16:10:37.827932 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.000 seconds
+16:10:37.828052 [debug] [Thread-1 (]: On test.commerce_analytics.unique_stg_refunds_refund_id.eec3c63081: Close
+16:10:37.828268 [info ] [Thread-4 (]: 7 of 46 PASS not_null_stg_refunds_refund_id .................................... [PASS in 0.03s]
+16:10:37.828410 [debug] [Thread-3 (]: On model.commerce_analytics.stg_subscriptions: COMMIT
+16:10:37.828966 [debug] [Thread-2 (]: On model.commerce_analytics.stg_users: COMMIT
+16:10:37.829169 [info ] [Thread-1 (]: 8 of 46 PASS unique_stg_refunds_refund_id ...................................... [PASS in 0.03s]
+16:10:37.829369 [debug] [Thread-4 (]: Finished running node test.commerce_analytics.not_null_stg_refunds_refund_id.e885f4bdde
+16:10:37.829532 [debug] [Thread-2 (]: Using postgres connection "model.commerce_analytics.stg_users"
+16:10:37.829713 [debug] [Thread-1 (]: Finished running node test.commerce_analytics.unique_stg_refunds_refund_id.eec3c63081
+16:10:37.829864 [debug] [Thread-4 (]: Began running node test.commerce_analytics.accepted_values_stg_payments_payment_method__card__ach__wire.26254d07a4
+16:10:37.830014 [debug] [Thread-3 (]: SQL status: COMMIT in 0.001 seconds
+16:10:37.830133 [debug] [Thread-2 (]: On model.commerce_analytics.stg_users: COMMIT
+16:10:37.830275 [debug] [Thread-1 (]: Began running node test.commerce_analytics.not_null_stg_payments_amount_cents.f29155186b
+16:10:37.830418 [info ] [Thread-4 (]: 9 of 46 START test accepted_values_stg_payments_payment_method__card__ach__wire  [RUN]
+16:10:37.830946 [debug] [Thread-3 (]: Applying DROP to: "inc_16_duplicate_raw_ea032340"."analytics"."stg_subscriptions__dbt_backup"
+16:10:37.831093 [info ] [Thread-1 (]: 10 of 46 START test not_null_stg_payments_amount_cents ......................... [RUN]
+16:10:37.831224 [debug] [Thread-2 (]: SQL status: COMMIT in 0.000 seconds
+16:10:37.831378 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly test.commerce_analytics.not_null_stg_refunds_refund_id.e885f4bdde, now test.commerce_analytics.accepted_values_stg_payments_payment_method__card__ach__wire.26254d07a4)
+16:10:37.831668 [debug] [Thread-3 (]: Using postgres connection "model.commerce_analytics.stg_subscriptions"
+16:10:37.831806 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.commerce_analytics.unique_stg_refunds_refund_id.eec3c63081, now test.commerce_analytics.not_null_stg_payments_amount_cents.f29155186b)
+16:10:37.832408 [debug] [Thread-2 (]: Applying DROP to: "inc_16_duplicate_raw_ea032340"."analytics"."stg_users__dbt_backup"
+16:10:37.832543 [debug] [Thread-4 (]: Began compiling node test.commerce_analytics.accepted_values_stg_payments_payment_method__card__ach__wire.26254d07a4
+16:10:37.832677 [debug] [Thread-3 (]: On model.commerce_analytics.stg_subscriptions: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "rca_ref", "target_name": "sandbox", "node_id": "model.commerce_analytics.stg_subscriptions"} */
+drop view if exists "inc_16_duplicate_raw_ea032340"."analytics"."stg_subscriptions__dbt_backup" cascade
+16:10:37.832801 [debug] [Thread-1 (]: Began compiling node test.commerce_analytics.not_null_stg_payments_amount_cents.f29155186b
+16:10:37.833077 [debug] [Thread-2 (]: Using postgres connection "model.commerce_analytics.stg_users"
+16:10:37.835373 [debug] [Thread-4 (]: Writing injected SQL for node "test.commerce_analytics.accepted_values_stg_payments_payment_method__card__ach__wire.26254d07a4"
+16:10:37.837480 [debug] [Thread-1 (]: Writing injected SQL for node "test.commerce_analytics.not_null_stg_payments_amount_cents.f29155186b"
+16:10:37.837618 [debug] [Thread-3 (]: SQL status: DROP VIEW in 0.002 seconds
+16:10:37.837742 [debug] [Thread-2 (]: On model.commerce_analytics.stg_users: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "rca_ref", "target_name": "sandbox", "node_id": "model.commerce_analytics.stg_users"} */
+drop view if exists "inc_16_duplicate_raw_ea032340"."analytics"."stg_users__dbt_backup" cascade
+16:10:37.838240 [debug] [Thread-3 (]: On model.commerce_analytics.stg_subscriptions: Close
+16:10:37.838552 [info ] [Thread-3 (]: 5 of 46 OK created sql view model analytics.stg_subscriptions .................. [CREATE VIEW in 0.04s]
+16:10:37.838694 [debug] [Thread-2 (]: SQL status: DROP VIEW in 0.000 seconds
+16:10:37.838876 [debug] [Thread-3 (]: Finished running node model.commerce_analytics.stg_subscriptions
+16:10:37.839011 [debug] [Thread-1 (]: Began executing node test.commerce_analytics.not_null_stg_payments_amount_cents.f29155186b
+16:10:37.839449 [debug] [Thread-2 (]: On model.commerce_analytics.stg_users: Close
+16:10:37.839578 [debug] [Thread-4 (]: Began executing node test.commerce_analytics.accepted_values_stg_payments_payment_method__card__ach__wire.26254d07a4
+16:10:37.839710 [debug] [Thread-3 (]: Began running node test.commerce_analytics.not_null_stg_payments_payment_id.c19cc50075
+16:10:37.840319 [debug] [Thread-1 (]: Writing runtime sql for node "test.commerce_analytics.not_null_stg_payments_amount_cents.f29155186b"
+16:10:37.841172 [debug] [Thread-4 (]: Writing runtime sql for node "test.commerce_analytics.accepted_values_stg_payments_payment_method__card__ach__wire.26254d07a4"
+16:10:37.840600 [info ] [Thread-2 (]: 6 of 46 OK created sql view model analytics.stg_users .......................... [CREATE VIEW in 0.04s]
+16:10:37.841347 [info ] [Thread-3 (]: 11 of 46 START test not_null_stg_payments_payment_id ........................... [RUN]
+16:10:37.841588 [debug] [Thread-2 (]: Finished running node model.commerce_analytics.stg_users
+16:10:37.841732 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly model.commerce_analytics.stg_subscriptions, now test.commerce_analytics.not_null_stg_payments_payment_id.c19cc50075)
+16:10:37.841887 [debug] [Thread-2 (]: Began running node test.commerce_analytics.not_null_stg_shipments_shipment_id.13d2043380
+16:10:37.842089 [debug] [Thread-3 (]: Began compiling node test.commerce_analytics.not_null_stg_payments_payment_id.c19cc50075
+16:10:37.842233 [info ] [Thread-2 (]: 12 of 46 START test not_null_stg_shipments_shipment_id ......................... [RUN]
+16:10:37.842434 [debug] [Thread-1 (]: Using postgres connection "test.commerce_analytics.not_null_stg_payments_amount_cents.f29155186b"
+16:10:37.844631 [debug] [Thread-3 (]: Writing injected SQL for node "test.commerce_analytics.not_null_stg_payments_payment_id.c19cc50075"
+16:10:37.844777 [debug] [Thread-4 (]: Using postgres connection "test.commerce_analytics.accepted_values_stg_payments_payment_method__card__ach__wire.26254d07a4"
+16:10:37.844926 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.commerce_analytics.stg_users, now test.commerce_analytics.not_null_stg_shipments_shipment_id.13d2043380)
+16:10:37.845064 [debug] [Thread-1 (]: On test.commerce_analytics.not_null_stg_payments_amount_cents.f29155186b: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "rca_ref", "target_name": "sandbox", "node_id": "test.commerce_analytics.not_null_stg_payments_amount_cents.f29155186b"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select amount_cents
+from "inc_16_duplicate_raw_ea032340"."analytics"."stg_payments"
+where amount_cents is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+16:10:37.845229 [debug] [Thread-4 (]: On test.commerce_analytics.accepted_values_stg_payments_payment_method__card__ach__wire.26254d07a4: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "rca_ref", "target_name": "sandbox", "node_id": "test.commerce_analytics.accepted_values_stg_payments_payment_method__card__ach__wire.26254d07a4"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with all_values as (
+
+    select
+        payment_method as value_field,
+        count(*) as n_records
+
+    from "inc_16_duplicate_raw_ea032340"."analytics"."stg_payments"
+    group by payment_method
+
+)
+
+select *
+from all_values
+where value_field not in (
+    'card','ach','wire'
+)
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+16:10:37.845372 [debug] [Thread-2 (]: Began compiling node test.commerce_analytics.not_null_stg_shipments_shipment_id.13d2043380
+16:10:37.845491 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+16:10:37.845612 [debug] [Thread-3 (]: Began executing node test.commerce_analytics.not_null_stg_payments_payment_id.c19cc50075
+16:10:37.845727 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+16:10:37.847924 [debug] [Thread-2 (]: Writing injected SQL for node "test.commerce_analytics.not_null_stg_shipments_shipment_id.13d2043380"
+16:10:37.848540 [debug] [Thread-3 (]: Writing runtime sql for node "test.commerce_analytics.not_null_stg_payments_payment_id.c19cc50075"
+16:10:37.848841 [debug] [Thread-2 (]: Began executing node test.commerce_analytics.not_null_stg_shipments_shipment_id.13d2043380
+16:10:37.848993 [debug] [Thread-3 (]: Using postgres connection "test.commerce_analytics.not_null_stg_payments_payment_id.c19cc50075"
+16:10:37.849645 [debug] [Thread-2 (]: Writing runtime sql for node "test.commerce_analytics.not_null_stg_shipments_shipment_id.13d2043380"
+16:10:37.849788 [debug] [Thread-3 (]: On test.commerce_analytics.not_null_stg_payments_payment_id.c19cc50075: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "rca_ref", "target_name": "sandbox", "node_id": "test.commerce_analytics.not_null_stg_payments_payment_id.c19cc50075"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select payment_id
+from "inc_16_duplicate_raw_ea032340"."analytics"."stg_payments"
+where payment_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+16:10:37.849949 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+16:10:37.850147 [debug] [Thread-2 (]: Using postgres connection "test.commerce_analytics.not_null_stg_shipments_shipment_id.13d2043380"
+16:10:37.850292 [debug] [Thread-2 (]: On test.commerce_analytics.not_null_stg_shipments_shipment_id.13d2043380: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "rca_ref", "target_name": "sandbox", "node_id": "test.commerce_analytics.not_null_stg_shipments_shipment_id.13d2043380"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select shipment_id
+from "inc_16_duplicate_raw_ea032340"."analytics"."stg_shipments"
+where shipment_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+16:10:37.850416 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+16:10:37.850737 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.005 seconds
+16:10:37.851358 [debug] [Thread-1 (]: On test.commerce_analytics.not_null_stg_payments_amount_cents.f29155186b: ROLLBACK
+16:10:37.851498 [debug] [Thread-4 (]: SQL status: SELECT 1 in 0.006 seconds
+16:10:37.852006 [debug] [Thread-4 (]: On test.commerce_analytics.accepted_values_stg_payments_payment_method__card__ach__wire.26254d07a4: ROLLBACK
+16:10:37.852152 [debug] [Thread-1 (]: On test.commerce_analytics.not_null_stg_payments_amount_cents.f29155186b: Close
+16:10:37.852495 [debug] [Thread-4 (]: On test.commerce_analytics.accepted_values_stg_payments_payment_method__card__ach__wire.26254d07a4: Close
+16:10:37.852646 [debug] [Thread-3 (]: SQL status: SELECT 1 in 0.003 seconds
+16:10:37.852388 [info ] [Thread-1 (]: 10 of 46 PASS not_null_stg_payments_amount_cents ............................... [PASS in 0.02s]
+16:10:37.853384 [debug] [Thread-3 (]: On test.commerce_analytics.not_null_stg_payments_payment_id.c19cc50075: ROLLBACK
+16:10:37.853519 [debug] [Thread-2 (]: SQL status: SELECT 1 in 0.003 seconds
+16:10:37.852902 [info ] [Thread-4 (]: 9 of 46 PASS accepted_values_stg_payments_payment_method__card__ach__wire ...... [PASS in 0.02s]
+16:10:37.853746 [debug] [Thread-1 (]: Finished running node test.commerce_analytics.not_null_stg_payments_amount_cents.f29155186b
+16:10:37.854210 [debug] [Thread-2 (]: On test.commerce_analytics.not_null_stg_shipments_shipment_id.13d2043380: ROLLBACK
+16:10:37.854339 [debug] [Thread-3 (]: On test.commerce_analytics.not_null_stg_payments_payment_id.c19cc50075: Close
+16:10:37.854517 [debug] [Thread-4 (]: Finished running node test.commerce_analytics.accepted_values_stg_payments_payment_method__card__ach__wire.26254d07a4
+16:10:37.854665 [debug] [Thread-1 (]: Began running node test.commerce_analytics.unique_stg_payments_payment_id.3744510712
+16:10:37.854904 [info ] [Thread-3 (]: 11 of 46 PASS not_null_stg_payments_payment_id ................................. [PASS in 0.01s]
+16:10:37.855036 [debug] [Thread-2 (]: On test.commerce_analytics.not_null_stg_shipments_shipment_id.13d2043380: Close
+16:10:37.855169 [debug] [Thread-4 (]: Began running node test.commerce_analytics.unique_stg_shipments_shipment_id.61ce1cfa9c
+16:10:37.855312 [info ] [Thread-1 (]: 13 of 46 START test unique_stg_payments_payment_id ............................. [RUN]
+16:10:37.855499 [debug] [Thread-3 (]: Finished running node test.commerce_analytics.not_null_stg_payments_payment_id.c19cc50075
+16:10:37.855690 [info ] [Thread-2 (]: 12 of 46 PASS not_null_stg_shipments_shipment_id ............................... [PASS in 0.01s]
+16:10:37.855796 [info ] [Thread-4 (]: 14 of 46 START test unique_stg_shipments_shipment_id ........................... [RUN]
+16:10:37.855994 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.commerce_analytics.not_null_stg_payments_amount_cents.f29155186b, now test.commerce_analytics.unique_stg_payments_payment_id.3744510712)
+16:10:37.856142 [debug] [Thread-3 (]: Began running node test.commerce_analytics.assert_discount_rate_not_truncated
+16:10:37.856330 [debug] [Thread-2 (]: Finished running node test.commerce_analytics.not_null_stg_shipments_shipment_id.13d2043380
+16:10:37.856464 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly test.commerce_analytics.accepted_values_stg_payments_payment_method__card__ach__wire.26254d07a4, now test.commerce_analytics.unique_stg_shipments_shipment_id.61ce1cfa9c)
+16:10:37.856594 [debug] [Thread-1 (]: Began compiling node test.commerce_analytics.unique_stg_payments_payment_id.3744510712
+16:10:37.856720 [info ] [Thread-3 (]: 15 of 46 START test assert_discount_rate_not_truncated ......................... [RUN]
+16:10:37.856863 [debug] [Thread-2 (]: Began running node test.commerce_analytics.assert_orders_non_empty
+16:10:37.856997 [debug] [Thread-4 (]: Began compiling node test.commerce_analytics.unique_stg_shipments_shipment_id.61ce1cfa9c
+16:10:37.859363 [debug] [Thread-1 (]: Writing injected SQL for node "test.commerce_analytics.unique_stg_payments_payment_id.3744510712"
+16:10:37.859513 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.commerce_analytics.not_null_stg_payments_payment_id.c19cc50075, now test.commerce_analytics.assert_discount_rate_not_truncated)
+16:10:37.859646 [info ] [Thread-2 (]: 16 of 46 START test assert_orders_non_empty .................................... [RUN]
+16:10:37.862431 [debug] [Thread-4 (]: Writing injected SQL for node "test.commerce_analytics.unique_stg_shipments_shipment_id.61ce1cfa9c"
+16:10:37.862599 [debug] [Thread-3 (]: Began compiling node test.commerce_analytics.assert_discount_rate_not_truncated
+16:10:37.862754 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.commerce_analytics.not_null_stg_shipments_shipment_id.13d2043380, now test.commerce_analytics.assert_orders_non_empty)
+16:10:37.863372 [debug] [Thread-3 (]: Writing injected SQL for node "test.commerce_analytics.assert_discount_rate_not_truncated"
+16:10:37.863537 [debug] [Thread-2 (]: Began compiling node test.commerce_analytics.assert_orders_non_empty
+16:10:37.863661 [debug] [Thread-1 (]: Began executing node test.commerce_analytics.unique_stg_payments_payment_id.3744510712
+16:10:37.863773 [debug] [Thread-4 (]: Began executing node test.commerce_analytics.unique_stg_shipments_shipment_id.61ce1cfa9c
+16:10:37.864363 [debug] [Thread-2 (]: Writing injected SQL for node "test.commerce_analytics.assert_orders_non_empty"
+16:10:37.865037 [debug] [Thread-1 (]: Writing runtime sql for node "test.commerce_analytics.unique_stg_payments_payment_id.3744510712"
+16:10:37.865577 [debug] [Thread-4 (]: Writing runtime sql for node "test.commerce_analytics.unique_stg_shipments_shipment_id.61ce1cfa9c"
+16:10:37.865783 [debug] [Thread-3 (]: Began executing node test.commerce_analytics.assert_discount_rate_not_truncated
+16:10:37.866407 [debug] [Thread-3 (]: Writing runtime sql for node "test.commerce_analytics.assert_discount_rate_not_truncated"
+16:10:37.866576 [debug] [Thread-2 (]: Began executing node test.commerce_analytics.assert_orders_non_empty
+16:10:37.867197 [debug] [Thread-2 (]: Writing runtime sql for node "test.commerce_analytics.assert_orders_non_empty"
+16:10:37.867369 [debug] [Thread-4 (]: Using postgres connection "test.commerce_analytics.unique_stg_shipments_shipment_id.61ce1cfa9c"
+16:10:37.867503 [debug] [Thread-4 (]: On test.commerce_analytics.unique_stg_shipments_shipment_id.61ce1cfa9c: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "rca_ref", "target_name": "sandbox", "node_id": "test.commerce_analytics.unique_stg_shipments_shipment_id.61ce1cfa9c"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    shipment_id as unique_field,
+    count(*) as n_records
+
+from "inc_16_duplicate_raw_ea032340"."analytics"."stg_shipments"
+where shipment_id is not null
+group by shipment_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+16:10:37.867652 [debug] [Thread-1 (]: Using postgres connection "test.commerce_analytics.unique_stg_payments_payment_id.3744510712"
+16:10:37.867774 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+16:10:37.867916 [debug] [Thread-1 (]: On test.commerce_analytics.unique_stg_payments_payment_id.3744510712: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "rca_ref", "target_name": "sandbox", "node_id": "test.commerce_analytics.unique_stg_payments_payment_id.3744510712"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    payment_id as unique_field,
+    count(*) as n_records
+
+from "inc_16_duplicate_raw_ea032340"."analytics"."stg_payments"
+where payment_id is not null
+group by payment_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+16:10:37.868123 [debug] [Thread-3 (]: Using postgres connection "test.commerce_analytics.assert_discount_rate_not_truncated"
+16:10:37.868252 [debug] [Thread-2 (]: Using postgres connection "test.commerce_analytics.assert_orders_non_empty"
+16:10:37.868365 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+16:10:37.868502 [debug] [Thread-3 (]: On test.commerce_analytics.assert_discount_rate_not_truncated: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "rca_ref", "target_name": "sandbox", "node_id": "test.commerce_analytics.assert_discount_rate_not_truncated"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  -- Singular data test: discounted orders must have non-zero fractional discount_rate.
+select
+    order_id,
+    subtotal_cents,
+    discount_cents,
+    discount_rate
+from "inc_16_duplicate_raw_ea032340"."analytics"."stg_orders"
+where discount_cents > 0
+  and subtotal_cents > discount_cents
+  and discount_rate <= 0
+  
+  
+      
+    ) dbt_internal_test
+16:10:37.868649 [debug] [Thread-2 (]: On test.commerce_analytics.assert_orders_non_empty: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "rca_ref", "target_name": "sandbox", "node_id": "test.commerce_analytics.assert_orders_non_empty"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  -- Singular data test: upstream raw orders extract must never be empty (0 rows).
+with row_check as (
+    select count(*) as cnt from "inc_16_duplicate_raw_ea032340"."analytics"."stg_orders"
+)
+select cnt
+from row_check
+where cnt = 0
+  
+  
+      
+    ) dbt_internal_test
+16:10:37.868821 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+16:10:37.868953 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+16:10:37.870589 [debug] [Thread-4 (]: SQL status: SELECT 1 in 0.003 seconds
+16:10:37.870728 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.002 seconds
+16:10:37.871325 [debug] [Thread-4 (]: On test.commerce_analytics.unique_stg_shipments_shipment_id.61ce1cfa9c: ROLLBACK
+16:10:37.871832 [debug] [Thread-1 (]: On test.commerce_analytics.unique_stg_payments_payment_id.3744510712: ROLLBACK
+16:10:37.871972 [debug] [Thread-3 (]: SQL status: SELECT 1 in 0.003 seconds
+16:10:37.872464 [debug] [Thread-3 (]: On test.commerce_analytics.assert_discount_rate_not_truncated: ROLLBACK
+16:10:37.872588 [debug] [Thread-4 (]: On test.commerce_analytics.unique_stg_shipments_shipment_id.61ce1cfa9c: Close
+16:10:37.872709 [debug] [Thread-1 (]: On test.commerce_analytics.unique_stg_payments_payment_id.3744510712: Close
+16:10:37.872841 [debug] [Thread-2 (]: SQL status: SELECT 1 in 0.004 seconds
+16:10:37.872960 [debug] [Thread-3 (]: On test.commerce_analytics.assert_discount_rate_not_truncated: Close
+16:10:37.873801 [debug] [Thread-2 (]: On test.commerce_analytics.assert_orders_non_empty: ROLLBACK
+16:10:37.873183 [info ] [Thread-4 (]: 14 of 46 PASS unique_stg_shipments_shipment_id ................................. [PASS in 0.02s]
+16:10:37.873362 [info ] [Thread-1 (]: 13 of 46 PASS unique_stg_payments_payment_id ................................... [PASS in 0.02s]
+16:10:37.874087 [info ] [Thread-3 (]: 15 of 46 PASS assert_discount_rate_not_truncated ............................... [PASS in 0.01s]
+16:10:37.874290 [debug] [Thread-4 (]: Finished running node test.commerce_analytics.unique_stg_shipments_shipment_id.61ce1cfa9c
+16:10:37.874419 [debug] [Thread-2 (]: On test.commerce_analytics.assert_orders_non_empty: Close
+16:10:37.874594 [debug] [Thread-1 (]: Finished running node test.commerce_analytics.unique_stg_payments_payment_id.3744510712
+16:10:37.874769 [debug] [Thread-3 (]: Finished running node test.commerce_analytics.assert_discount_rate_not_truncated
+16:10:37.874914 [debug] [Thread-4 (]: Began running node test.commerce_analytics.not_null_stg_orders_order_id.81cfe2fe64
+16:10:37.875125 [debug] [Thread-1 (]: Began running node test.commerce_analytics.not_null_stg_orders_user_id.7d129d0209
+16:10:37.875303 [info ] [Thread-2 (]: 16 of 46 PASS assert_orders_non_empty .......................................... [PASS in 0.01s]
+16:10:37.875463 [debug] [Thread-3 (]: Began running node test.commerce_analytics.relationships_stg_refunds_order_id__order_id__ref_stg_orders_.24e8ddfa71
+16:10:37.875629 [info ] [Thread-4 (]: 17 of 46 START test not_null_stg_orders_order_id ............................... [RUN]
+16:10:37.875770 [info ] [Thread-1 (]: 18 of 46 START test not_null_stg_orders_user_id ................................ [RUN]
+16:10:37.875958 [debug] [Thread-2 (]: Finished running node test.commerce_analytics.assert_orders_non_empty
+16:10:37.876084 [info ] [Thread-3 (]: 19 of 46 START test relationships_stg_refunds_order_id__order_id__ref_stg_orders_  [RUN]
+16:10:37.876233 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly test.commerce_analytics.unique_stg_shipments_shipment_id.61ce1cfa9c, now test.commerce_analytics.not_null_stg_orders_order_id.81cfe2fe64)
+16:10:37.876374 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.commerce_analytics.unique_stg_payments_payment_id.3744510712, now test.commerce_analytics.not_null_stg_orders_user_id.7d129d0209)
+16:10:37.876514 [debug] [Thread-2 (]: Began running node test.commerce_analytics.unique_stg_orders_order_id.e3b841c71a
+16:10:37.876669 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.commerce_analytics.assert_discount_rate_not_truncated, now test.commerce_analytics.relationships_stg_refunds_order_id__order_id__ref_stg_orders_.24e8ddfa71)
+16:10:37.876801 [debug] [Thread-4 (]: Began compiling node test.commerce_analytics.not_null_stg_orders_order_id.81cfe2fe64
+16:10:37.876922 [debug] [Thread-1 (]: Began compiling node test.commerce_analytics.not_null_stg_orders_user_id.7d129d0209
+16:10:37.877045 [info ] [Thread-2 (]: 20 of 46 START test unique_stg_orders_order_id ................................. [RUN]
+16:10:37.877182 [debug] [Thread-3 (]: Began compiling node test.commerce_analytics.relationships_stg_refunds_order_id__order_id__ref_stg_orders_.24e8ddfa71
+16:10:37.879645 [debug] [Thread-4 (]: Writing injected SQL for node "test.commerce_analytics.not_null_stg_orders_order_id.81cfe2fe64"
+16:10:37.881905 [debug] [Thread-1 (]: Writing injected SQL for node "test.commerce_analytics.not_null_stg_orders_user_id.7d129d0209"
+16:10:37.882061 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.commerce_analytics.assert_orders_non_empty, now test.commerce_analytics.unique_stg_orders_order_id.e3b841c71a)
+16:10:37.885682 [debug] [Thread-3 (]: Writing injected SQL for node "test.commerce_analytics.relationships_stg_refunds_order_id__order_id__ref_stg_orders_.24e8ddfa71"
+16:10:37.885898 [debug] [Thread-2 (]: Began compiling node test.commerce_analytics.unique_stg_orders_order_id.e3b841c71a
+16:10:37.888217 [debug] [Thread-2 (]: Writing injected SQL for node "test.commerce_analytics.unique_stg_orders_order_id.e3b841c71a"
+16:10:37.888360 [debug] [Thread-1 (]: Began executing node test.commerce_analytics.not_null_stg_orders_user_id.7d129d0209
+16:10:37.888481 [debug] [Thread-4 (]: Began executing node test.commerce_analytics.not_null_stg_orders_order_id.81cfe2fe64
+16:10:37.889104 [debug] [Thread-1 (]: Writing runtime sql for node "test.commerce_analytics.not_null_stg_orders_user_id.7d129d0209"
+16:10:37.889661 [debug] [Thread-4 (]: Writing runtime sql for node "test.commerce_analytics.not_null_stg_orders_order_id.81cfe2fe64"
+16:10:37.889828 [debug] [Thread-2 (]: Began executing node test.commerce_analytics.unique_stg_orders_order_id.e3b841c71a
+16:10:37.889956 [debug] [Thread-3 (]: Began executing node test.commerce_analytics.relationships_stg_refunds_order_id__order_id__ref_stg_orders_.24e8ddfa71
+16:10:37.890637 [debug] [Thread-2 (]: Writing runtime sql for node "test.commerce_analytics.unique_stg_orders_order_id.e3b841c71a"
+16:10:37.891205 [debug] [Thread-3 (]: Writing runtime sql for node "test.commerce_analytics.relationships_stg_refunds_order_id__order_id__ref_stg_orders_.24e8ddfa71"
+16:10:37.891387 [debug] [Thread-1 (]: Using postgres connection "test.commerce_analytics.not_null_stg_orders_user_id.7d129d0209"
+16:10:37.891545 [debug] [Thread-4 (]: Using postgres connection "test.commerce_analytics.not_null_stg_orders_order_id.81cfe2fe64"
+16:10:37.891703 [debug] [Thread-1 (]: On test.commerce_analytics.not_null_stg_orders_user_id.7d129d0209: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "rca_ref", "target_name": "sandbox", "node_id": "test.commerce_analytics.not_null_stg_orders_user_id.7d129d0209"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select user_id
+from "inc_16_duplicate_raw_ea032340"."analytics"."stg_orders"
+where user_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+16:10:37.891850 [debug] [Thread-4 (]: On test.commerce_analytics.not_null_stg_orders_order_id.81cfe2fe64: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "rca_ref", "target_name": "sandbox", "node_id": "test.commerce_analytics.not_null_stg_orders_order_id.81cfe2fe64"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select order_id
+from "inc_16_duplicate_raw_ea032340"."analytics"."stg_orders"
+where order_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+16:10:37.892000 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+16:10:37.892129 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+16:10:37.892297 [debug] [Thread-3 (]: Using postgres connection "test.commerce_analytics.relationships_stg_refunds_order_id__order_id__ref_stg_orders_.24e8ddfa71"
+16:10:37.892432 [debug] [Thread-2 (]: Using postgres connection "test.commerce_analytics.unique_stg_orders_order_id.e3b841c71a"
+16:10:37.892603 [debug] [Thread-3 (]: On test.commerce_analytics.relationships_stg_refunds_order_id__order_id__ref_stg_orders_.24e8ddfa71: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "rca_ref", "target_name": "sandbox", "node_id": "test.commerce_analytics.relationships_stg_refunds_order_id__order_id__ref_stg_orders_.24e8ddfa71"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with child as (
+    select order_id as from_field
+    from "inc_16_duplicate_raw_ea032340"."analytics"."stg_refunds"
+    where order_id is not null
+),
+
+parent as (
+    select order_id as to_field
+    from "inc_16_duplicate_raw_ea032340"."analytics"."stg_orders"
+)
+
+select
+    from_field
+
+from child
+left join parent
+    on child.from_field = parent.to_field
+
+where parent.to_field is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+16:10:37.892756 [debug] [Thread-2 (]: On test.commerce_analytics.unique_stg_orders_order_id.e3b841c71a: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "rca_ref", "target_name": "sandbox", "node_id": "test.commerce_analytics.unique_stg_orders_order_id.e3b841c71a"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    order_id as unique_field,
+    count(*) as n_records
+
+from "inc_16_duplicate_raw_ea032340"."analytics"."stg_orders"
+where order_id is not null
+group by order_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+16:10:37.892900 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+16:10:37.893068 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+16:10:37.895064 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.003 seconds
+16:10:37.895701 [debug] [Thread-1 (]: On test.commerce_analytics.not_null_stg_orders_user_id.7d129d0209: ROLLBACK
+16:10:37.895850 [debug] [Thread-4 (]: SQL status: SELECT 1 in 0.004 seconds
+16:10:37.895998 [debug] [Thread-3 (]: SQL status: SELECT 1 in 0.003 seconds
+16:10:37.896498 [debug] [Thread-4 (]: On test.commerce_analytics.not_null_stg_orders_order_id.81cfe2fe64: ROLLBACK
+16:10:37.896638 [debug] [Thread-2 (]: SQL status: SELECT 1 in 0.004 seconds
+16:10:37.897095 [debug] [Thread-3 (]: On test.commerce_analytics.relationships_stg_refunds_order_id__order_id__ref_stg_orders_.24e8ddfa71: ROLLBACK
+16:10:37.897228 [debug] [Thread-1 (]: On test.commerce_analytics.not_null_stg_orders_user_id.7d129d0209: Close
+16:10:37.897725 [debug] [Thread-2 (]: On test.commerce_analytics.unique_stg_orders_order_id.e3b841c71a: ROLLBACK
+16:10:37.897860 [debug] [Thread-4 (]: On test.commerce_analytics.not_null_stg_orders_order_id.81cfe2fe64: Close
+16:10:37.898219 [debug] [Thread-3 (]: On test.commerce_analytics.relationships_stg_refunds_order_id__order_id__ref_stg_orders_.24e8ddfa71: Close
+16:10:37.898342 [debug] [Thread-2 (]: On test.commerce_analytics.unique_stg_orders_order_id.e3b841c71a: Close
+16:10:37.898105 [info ] [Thread-1 (]: 18 of 46 PASS not_null_stg_orders_user_id ...................................... [PASS in 0.02s]
+16:10:37.898602 [info ] [Thread-4 (]: 17 of 46 PASS not_null_stg_orders_order_id ..................................... [PASS in 0.02s]
+16:10:37.899159 [debug] [Thread-1 (]: Finished running node test.commerce_analytics.not_null_stg_orders_user_id.7d129d0209
+16:10:37.898772 [info ] [Thread-3 (]: 19 of 46 PASS relationships_stg_refunds_order_id__order_id__ref_stg_orders_ .... [PASS in 0.02s]
+16:10:37.899394 [debug] [Thread-4 (]: Finished running node test.commerce_analytics.not_null_stg_orders_order_id.81cfe2fe64
+16:10:37.898972 [error] [Thread-2 (]: 20 of 46 FAIL 1 unique_stg_orders_order_id ..................................... [FAIL 1 in 0.02s]
+16:10:37.899577 [debug] [Thread-1 (]: Began running node test.commerce_analytics.not_null_stg_subscriptions_subscription_id.68a3edda91
+16:10:37.899786 [debug] [Thread-3 (]: Finished running node test.commerce_analytics.relationships_stg_refunds_order_id__order_id__ref_stg_orders_.24e8ddfa71
+16:10:37.899934 [debug] [Thread-4 (]: Began running node test.commerce_analytics.unique_stg_subscriptions_subscription_id.d45e893a6e
+16:10:37.900127 [debug] [Thread-2 (]: Finished running node test.commerce_analytics.unique_stg_orders_order_id.e3b841c71a
+16:10:37.900272 [info ] [Thread-1 (]: 21 of 46 START test not_null_stg_subscriptions_subscription_id ................. [RUN]
+16:10:37.900444 [debug] [Thread-3 (]: Began running node test.commerce_analytics.not_null_stg_users_email.2723c62e0e
+16:10:37.900602 [info ] [Thread-4 (]: 22 of 46 START test unique_stg_subscriptions_subscription_id ................... [RUN]
+16:10:37.900782 [debug] [Thread-2 (]: Began running node test.commerce_analytics.not_null_stg_users_user_id.980dfc1b77
+16:10:37.900959 [debug] [Thread-7 (]: Marking all children of 'test.commerce_analytics.unique_stg_orders_order_id.e3b841c71a' to be skipped because of status 'fail'.  Reason: Got 1 result, configured to fail if != 0.
+16:10:37.901108 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.commerce_analytics.not_null_stg_orders_user_id.7d129d0209, now test.commerce_analytics.not_null_stg_subscriptions_subscription_id.68a3edda91)
+16:10:37.901244 [info ] [Thread-3 (]: 23 of 46 START test not_null_stg_users_email ................................... [RUN]
+16:10:37.901412 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly test.commerce_analytics.not_null_stg_orders_order_id.81cfe2fe64, now test.commerce_analytics.unique_stg_subscriptions_subscription_id.d45e893a6e)
+16:10:37.901552 [info ] [Thread-2 (]: 24 of 46 START test not_null_stg_users_user_id ................................. [RUN]
+16:10:37.901831 [debug] [Thread-1 (]: Began compiling node test.commerce_analytics.not_null_stg_subscriptions_subscription_id.68a3edda91
+16:10:37.901975 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.commerce_analytics.relationships_stg_refunds_order_id__order_id__ref_stg_orders_.24e8ddfa71, now test.commerce_analytics.not_null_stg_users_email.2723c62e0e)
+16:10:37.902113 [debug] [Thread-4 (]: Began compiling node test.commerce_analytics.unique_stg_subscriptions_subscription_id.d45e893a6e
+16:10:37.902261 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.commerce_analytics.unique_stg_orders_order_id.e3b841c71a, now test.commerce_analytics.not_null_stg_users_user_id.980dfc1b77)
+16:10:37.904725 [debug] [Thread-1 (]: Writing injected SQL for node "test.commerce_analytics.not_null_stg_subscriptions_subscription_id.68a3edda91"
+16:10:37.904861 [debug] [Thread-3 (]: Began compiling node test.commerce_analytics.not_null_stg_users_email.2723c62e0e
+16:10:37.907594 [debug] [Thread-4 (]: Writing injected SQL for node "test.commerce_analytics.unique_stg_subscriptions_subscription_id.d45e893a6e"
+16:10:37.907742 [debug] [Thread-2 (]: Began compiling node test.commerce_analytics.not_null_stg_users_user_id.980dfc1b77
+16:10:37.909949 [debug] [Thread-3 (]: Writing injected SQL for node "test.commerce_analytics.not_null_stg_users_email.2723c62e0e"
+16:10:37.912286 [debug] [Thread-2 (]: Writing injected SQL for node "test.commerce_analytics.not_null_stg_users_user_id.980dfc1b77"
+16:10:37.912605 [debug] [Thread-4 (]: Began executing node test.commerce_analytics.unique_stg_subscriptions_subscription_id.d45e893a6e
+16:10:37.913241 [debug] [Thread-4 (]: Writing runtime sql for node "test.commerce_analytics.unique_stg_subscriptions_subscription_id.d45e893a6e"
+16:10:37.913396 [debug] [Thread-1 (]: Began executing node test.commerce_analytics.not_null_stg_subscriptions_subscription_id.68a3edda91
+16:10:37.913543 [debug] [Thread-3 (]: Began executing node test.commerce_analytics.not_null_stg_users_email.2723c62e0e
+16:10:37.914288 [debug] [Thread-1 (]: Writing runtime sql for node "test.commerce_analytics.not_null_stg_subscriptions_subscription_id.68a3edda91"
+16:10:37.914423 [debug] [Thread-2 (]: Began executing node test.commerce_analytics.not_null_stg_users_user_id.980dfc1b77
+16:10:37.915060 [debug] [Thread-3 (]: Writing runtime sql for node "test.commerce_analytics.not_null_stg_users_email.2723c62e0e"
+16:10:37.915345 [debug] [Thread-4 (]: Using postgres connection "test.commerce_analytics.unique_stg_subscriptions_subscription_id.d45e893a6e"
+16:10:37.915934 [debug] [Thread-2 (]: Writing runtime sql for node "test.commerce_analytics.not_null_stg_users_user_id.980dfc1b77"
+16:10:37.916126 [debug] [Thread-4 (]: On test.commerce_analytics.unique_stg_subscriptions_subscription_id.d45e893a6e: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "rca_ref", "target_name": "sandbox", "node_id": "test.commerce_analytics.unique_stg_subscriptions_subscription_id.d45e893a6e"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    subscription_id as unique_field,
+    count(*) as n_records
+
+from "inc_16_duplicate_raw_ea032340"."analytics"."stg_subscriptions"
+where subscription_id is not null
+group by subscription_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+16:10:37.916327 [debug] [Thread-1 (]: Using postgres connection "test.commerce_analytics.not_null_stg_subscriptions_subscription_id.68a3edda91"
+16:10:37.916458 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+16:10:37.916597 [debug] [Thread-3 (]: Using postgres connection "test.commerce_analytics.not_null_stg_users_email.2723c62e0e"
+16:10:37.916802 [debug] [Thread-1 (]: On test.commerce_analytics.not_null_stg_subscriptions_subscription_id.68a3edda91: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "rca_ref", "target_name": "sandbox", "node_id": "test.commerce_analytics.not_null_stg_subscriptions_subscription_id.68a3edda91"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select subscription_id
+from "inc_16_duplicate_raw_ea032340"."analytics"."stg_subscriptions"
+where subscription_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+16:10:37.917032 [debug] [Thread-2 (]: Using postgres connection "test.commerce_analytics.not_null_stg_users_user_id.980dfc1b77"
+16:10:37.917172 [debug] [Thread-3 (]: On test.commerce_analytics.not_null_stg_users_email.2723c62e0e: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "rca_ref", "target_name": "sandbox", "node_id": "test.commerce_analytics.not_null_stg_users_email.2723c62e0e"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select email
+from "inc_16_duplicate_raw_ea032340"."analytics"."stg_users"
+where email is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+16:10:37.917305 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+16:10:37.917439 [debug] [Thread-2 (]: On test.commerce_analytics.not_null_stg_users_user_id.980dfc1b77: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "rca_ref", "target_name": "sandbox", "node_id": "test.commerce_analytics.not_null_stg_users_user_id.980dfc1b77"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select user_id
+from "inc_16_duplicate_raw_ea032340"."analytics"."stg_users"
+where user_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+16:10:37.917574 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+16:10:37.917740 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+16:10:37.920200 [debug] [Thread-4 (]: SQL status: SELECT 1 in 0.004 seconds
+16:10:37.921104 [debug] [Thread-4 (]: On test.commerce_analytics.unique_stg_subscriptions_subscription_id.d45e893a6e: ROLLBACK
+16:10:37.921258 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.004 seconds
+16:10:37.921828 [debug] [Thread-1 (]: On test.commerce_analytics.not_null_stg_subscriptions_subscription_id.68a3edda91: ROLLBACK
+16:10:37.921976 [debug] [Thread-3 (]: SQL status: SELECT 1 in 0.004 seconds
+16:10:37.922100 [debug] [Thread-4 (]: On test.commerce_analytics.unique_stg_subscriptions_subscription_id.d45e893a6e: Close
+16:10:37.922231 [debug] [Thread-2 (]: SQL status: SELECT 1 in 0.004 seconds
+16:10:37.922360 [debug] [Thread-1 (]: On test.commerce_analytics.not_null_stg_subscriptions_subscription_id.68a3edda91: Close
+16:10:37.922842 [debug] [Thread-3 (]: On test.commerce_analytics.not_null_stg_users_email.2723c62e0e: ROLLBACK
+16:10:37.923585 [debug] [Thread-2 (]: On test.commerce_analytics.not_null_stg_users_user_id.980dfc1b77: ROLLBACK
+16:10:37.923095 [info ] [Thread-4 (]: 22 of 46 PASS unique_stg_subscriptions_subscription_id ......................... [PASS in 0.02s]
+16:10:37.923837 [info ] [Thread-1 (]: 21 of 46 PASS not_null_stg_subscriptions_subscription_id ....................... [PASS in 0.02s]
+16:10:37.924079 [debug] [Thread-4 (]: Finished running node test.commerce_analytics.unique_stg_subscriptions_subscription_id.d45e893a6e
+16:10:37.924210 [debug] [Thread-2 (]: On test.commerce_analytics.not_null_stg_users_user_id.980dfc1b77: Close
+16:10:37.924333 [debug] [Thread-3 (]: On test.commerce_analytics.not_null_stg_users_email.2723c62e0e: Close
+16:10:37.924508 [debug] [Thread-1 (]: Finished running node test.commerce_analytics.not_null_stg_subscriptions_subscription_id.68a3edda91
+16:10:37.924661 [debug] [Thread-4 (]: Began running node test.commerce_analytics.unique_stg_users_user_id.c2ff477e6b
+16:10:37.924897 [info ] [Thread-2 (]: 24 of 46 PASS not_null_stg_users_user_id ....................................... [PASS in 0.02s]
+16:10:37.925096 [info ] [Thread-3 (]: 23 of 46 PASS not_null_stg_users_email ......................................... [PASS in 0.02s]
+16:10:37.925253 [debug] [Thread-1 (]: Began running node model.commerce_analytics.int_order_shipments
+16:10:37.925619 [debug] [Thread-2 (]: Finished running node test.commerce_analytics.not_null_stg_users_user_id.980dfc1b77
+16:10:37.925446 [info ] [Thread-4 (]: 25 of 46 START test unique_stg_users_user_id ................................... [RUN]
+16:10:37.925834 [debug] [Thread-3 (]: Finished running node test.commerce_analytics.not_null_stg_users_email.2723c62e0e
+16:10:37.926024 [info ] [Thread-1 (]: 26 of 46 START sql view model analytics.int_order_shipments .................... [RUN]
+16:10:37.926184 [debug] [Thread-2 (]: Began running node model.commerce_analytics.int_order_payments
+16:10:37.926349 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly test.commerce_analytics.unique_stg_subscriptions_subscription_id.d45e893a6e, now test.commerce_analytics.unique_stg_users_user_id.c2ff477e6b)
+16:10:37.926496 [debug] [Thread-3 (]: Began running node model.commerce_analytics.int_user_subscriptions
+16:10:37.926654 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.commerce_analytics.not_null_stg_subscriptions_subscription_id.68a3edda91, now model.commerce_analytics.int_order_shipments)
+16:10:37.926822 [info ] [Thread-2 (]: 27 of 46 START sql view model analytics.int_order_payments ..................... [RUN]
+16:10:37.926958 [debug] [Thread-4 (]: Began compiling node test.commerce_analytics.unique_stg_users_user_id.c2ff477e6b
+16:10:37.927127 [info ] [Thread-3 (]: 28 of 46 START sql view model analytics.int_user_subscriptions ................. [RUN]
+16:10:37.927265 [debug] [Thread-1 (]: Began compiling node model.commerce_analytics.int_order_shipments
+16:10:37.927411 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.commerce_analytics.not_null_stg_users_user_id.980dfc1b77, now model.commerce_analytics.int_order_payments)
+16:10:37.929963 [debug] [Thread-4 (]: Writing injected SQL for node "test.commerce_analytics.unique_stg_users_user_id.c2ff477e6b"
+16:10:37.937058 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.commerce_analytics.not_null_stg_users_email.2723c62e0e, now model.commerce_analytics.int_user_subscriptions)
+16:10:37.937696 [debug] [Thread-1 (]: Writing injected SQL for node "model.commerce_analytics.int_order_shipments"
+16:10:37.937835 [debug] [Thread-2 (]: Began compiling node model.commerce_analytics.int_order_payments
+16:10:37.937982 [debug] [Thread-3 (]: Began compiling node model.commerce_analytics.int_user_subscriptions
+16:10:37.938623 [debug] [Thread-2 (]: Writing injected SQL for node "model.commerce_analytics.int_order_payments"
+16:10:37.943006 [debug] [Thread-3 (]: Writing injected SQL for node "model.commerce_analytics.int_user_subscriptions"
+16:10:37.946622 [debug] [Thread-4 (]: Began executing node test.commerce_analytics.unique_stg_users_user_id.c2ff477e6b
+16:10:37.946864 [debug] [Thread-1 (]: Began executing node model.commerce_analytics.int_order_shipments
+16:10:37.948298 [debug] [Thread-4 (]: Writing runtime sql for node "test.commerce_analytics.unique_stg_users_user_id.c2ff477e6b"
+16:10:37.949770 [debug] [Thread-1 (]: Writing runtime sql for node "model.commerce_analytics.int_order_shipments"
+16:10:37.949923 [debug] [Thread-3 (]: Began executing node model.commerce_analytics.int_user_subscriptions
+16:10:37.950037 [debug] [Thread-2 (]: Began executing node model.commerce_analytics.int_order_payments
+16:10:37.951258 [debug] [Thread-3 (]: Writing runtime sql for node "model.commerce_analytics.int_user_subscriptions"
+16:10:37.952657 [debug] [Thread-2 (]: Writing runtime sql for node "model.commerce_analytics.int_order_payments"
+16:10:37.952857 [debug] [Thread-4 (]: Using postgres connection "test.commerce_analytics.unique_stg_users_user_id.c2ff477e6b"
+16:10:37.953137 [debug] [Thread-1 (]: Using postgres connection "model.commerce_analytics.int_order_shipments"
+16:10:37.953417 [debug] [Thread-2 (]: Using postgres connection "model.commerce_analytics.int_order_payments"
+16:10:37.953631 [debug] [Thread-3 (]: Using postgres connection "model.commerce_analytics.int_user_subscriptions"
+16:10:37.953776 [debug] [Thread-4 (]: On test.commerce_analytics.unique_stg_users_user_id.c2ff477e6b: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "rca_ref", "target_name": "sandbox", "node_id": "test.commerce_analytics.unique_stg_users_user_id.c2ff477e6b"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    user_id as unique_field,
+    count(*) as n_records
+
+from "inc_16_duplicate_raw_ea032340"."analytics"."stg_users"
+where user_id is not null
+group by user_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+16:10:37.954341 [debug] [Thread-1 (]: On model.commerce_analytics.int_order_shipments: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "rca_ref", "target_name": "sandbox", "node_id": "model.commerce_analytics.int_order_shipments"} */
+
+  create view "inc_16_duplicate_raw_ea032340"."analytics"."int_order_shipments__dbt_tmp"
+    
+    
+  as (
+    with shipments as (
+    select * from "inc_16_duplicate_raw_ea032340"."analytics"."stg_shipments"
+)
+
+select
+    order_id,
+    count(*)::int as shipment_count,
+    sum(shipping_cost_cents)::bigint as total_shipping_cost_cents,
+    min(shipped_at) as first_shipped_at,
+    max(shipped_at) as last_shipped_at
+from shipments
+group by order_id
+  );
+16:10:37.954514 [debug] [Thread-2 (]: On model.commerce_analytics.int_order_payments: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "rca_ref", "target_name": "sandbox", "node_id": "model.commerce_analytics.int_order_payments"} */
+
+  create view "inc_16_duplicate_raw_ea032340"."analytics"."int_order_payments__dbt_tmp"
+    
+    
+  as (
+    with payments as (
+    select * from "inc_16_duplicate_raw_ea032340"."analytics"."stg_payments"
+),
+
+payment_rollup as (
+    select
+        order_id,
+        sum(case when payment_status = 'captured' then amount_cents else 0 end)::bigint as paid_amount_cents,
+        sum(amount_cents)::bigint as gross_payment_cents,
+        count(*)::int as payment_count,
+        min(payment_method) as primary_payment_method,
+        min(paid_at) as first_paid_at
+    from payments
+    group by order_id
+)
+
+select
+    order_id,
+    paid_amount_cents,
+    gross_payment_cents,
+    payment_count,
+    primary_payment_method,
+    first_paid_at
+from payment_rollup
+  );
+16:10:37.954724 [debug] [Thread-3 (]: On model.commerce_analytics.int_user_subscriptions: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "rca_ref", "target_name": "sandbox", "node_id": "model.commerce_analytics.int_user_subscriptions"} */
+
+  create view "inc_16_duplicate_raw_ea032340"."analytics"."int_user_subscriptions__dbt_tmp"
+    
+    
+  as (
+    with subscriptions as (
+    select * from "inc_16_duplicate_raw_ea032340"."analytics"."stg_subscriptions"
+)
+
+select
+    user_id,
+    sum(case when sub_status = 'active' then monthly_price_cents else 0 end)::bigint as active_mrr_cents,
+    count(*) filter (where sub_status = 'active')::int as active_sub_count
+from subscriptions
+group by user_id
+  );
+16:10:37.954871 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+16:10:37.955009 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+16:10:37.955138 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+16:10:37.955265 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+16:10:37.960383 [debug] [Thread-4 (]: SQL status: SELECT 1 in 0.005 seconds
+16:10:37.961796 [debug] [Thread-4 (]: On test.commerce_analytics.unique_stg_users_user_id.c2ff477e6b: ROLLBACK
+16:10:37.962148 [debug] [Thread-1 (]: SQL status: CREATE VIEW in 0.007 seconds
+16:10:37.963722 [debug] [Thread-1 (]: Using postgres connection "model.commerce_analytics.int_order_shipments"
+16:10:37.963899 [debug] [Thread-2 (]: SQL status: CREATE VIEW in 0.009 seconds
+16:10:37.964054 [debug] [Thread-4 (]: On test.commerce_analytics.unique_stg_users_user_id.c2ff477e6b: Close
+16:10:37.964193 [debug] [Thread-1 (]: On model.commerce_analytics.int_order_shipments: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "rca_ref", "target_name": "sandbox", "node_id": "model.commerce_analytics.int_order_shipments"} */
+alter table "inc_16_duplicate_raw_ea032340"."analytics"."int_order_shipments__dbt_tmp" rename to "int_order_shipments"
+16:10:37.964330 [debug] [Thread-3 (]: SQL status: CREATE VIEW in 0.009 seconds
+16:10:37.965254 [debug] [Thread-2 (]: Using postgres connection "model.commerce_analytics.int_order_payments"
+16:10:37.965579 [info ] [Thread-4 (]: 25 of 46 PASS unique_stg_users_user_id ......................................... [PASS in 0.04s]
+16:10:37.966568 [debug] [Thread-3 (]: Using postgres connection "model.commerce_analytics.int_user_subscriptions"
+16:10:37.966703 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.001 seconds
+16:10:37.966849 [debug] [Thread-2 (]: On model.commerce_analytics.int_order_payments: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "rca_ref", "target_name": "sandbox", "node_id": "model.commerce_analytics.int_order_payments"} */
+alter table "inc_16_duplicate_raw_ea032340"."analytics"."int_order_payments__dbt_tmp" rename to "int_order_payments"
+16:10:37.967083 [debug] [Thread-4 (]: Finished running node test.commerce_analytics.unique_stg_users_user_id.c2ff477e6b
+16:10:37.967218 [debug] [Thread-3 (]: On model.commerce_analytics.int_user_subscriptions: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "rca_ref", "target_name": "sandbox", "node_id": "model.commerce_analytics.int_user_subscriptions"} */
+alter table "inc_16_duplicate_raw_ea032340"."analytics"."int_user_subscriptions__dbt_tmp" rename to "int_user_subscriptions"
+16:10:37.967826 [debug] [Thread-1 (]: On model.commerce_analytics.int_order_shipments: COMMIT
+16:10:37.968065 [debug] [Thread-1 (]: Using postgres connection "model.commerce_analytics.int_order_shipments"
+16:10:37.968198 [debug] [Thread-3 (]: SQL status: ALTER TABLE in 0.000 seconds
+16:10:37.968328 [debug] [Thread-1 (]: On model.commerce_analytics.int_order_shipments: COMMIT
+16:10:37.968447 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.000 seconds
+16:10:37.968992 [debug] [Thread-3 (]: On model.commerce_analytics.int_user_subscriptions: COMMIT
+16:10:37.969600 [debug] [Thread-2 (]: On model.commerce_analytics.int_order_payments: COMMIT
+16:10:37.969731 [debug] [Thread-1 (]: SQL status: COMMIT in 0.001 seconds
+16:10:37.969859 [debug] [Thread-3 (]: Using postgres connection "model.commerce_analytics.int_user_subscriptions"
+16:10:37.969990 [debug] [Thread-2 (]: Using postgres connection "model.commerce_analytics.int_order_payments"
+16:10:37.970518 [debug] [Thread-1 (]: Applying DROP to: "inc_16_duplicate_raw_ea032340"."analytics"."int_order_shipments__dbt_backup"
+16:10:37.970648 [debug] [Thread-3 (]: On model.commerce_analytics.int_user_subscriptions: COMMIT
+16:10:37.970835 [debug] [Thread-2 (]: On model.commerce_analytics.int_order_payments: COMMIT
+16:10:37.971138 [debug] [Thread-1 (]: Using postgres connection "model.commerce_analytics.int_order_shipments"
+16:10:37.971296 [debug] [Thread-1 (]: On model.commerce_analytics.int_order_shipments: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "rca_ref", "target_name": "sandbox", "node_id": "model.commerce_analytics.int_order_shipments"} */
+drop view if exists "inc_16_duplicate_raw_ea032340"."analytics"."int_order_shipments__dbt_backup" cascade
+16:10:37.971419 [debug] [Thread-2 (]: SQL status: COMMIT in 0.000 seconds
+16:10:37.971541 [debug] [Thread-3 (]: SQL status: COMMIT in 0.000 seconds
+16:10:37.971660 [debug] [Thread-1 (]: SQL status: DROP VIEW in 0.000 seconds
+16:10:37.972127 [debug] [Thread-2 (]: Applying DROP to: "inc_16_duplicate_raw_ea032340"."analytics"."int_order_payments__dbt_backup"
+16:10:37.973282 [debug] [Thread-3 (]: Applying DROP to: "inc_16_duplicate_raw_ea032340"."analytics"."int_user_subscriptions__dbt_backup"
+16:10:37.973744 [debug] [Thread-1 (]: On model.commerce_analytics.int_order_shipments: Close
+16:10:37.974030 [debug] [Thread-2 (]: Using postgres connection "model.commerce_analytics.int_order_payments"
+16:10:37.974321 [debug] [Thread-3 (]: Using postgres connection "model.commerce_analytics.int_user_subscriptions"
+16:10:37.974461 [debug] [Thread-2 (]: On model.commerce_analytics.int_order_payments: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "rca_ref", "target_name": "sandbox", "node_id": "model.commerce_analytics.int_order_payments"} */
+drop view if exists "inc_16_duplicate_raw_ea032340"."analytics"."int_order_payments__dbt_backup" cascade
+16:10:37.974751 [info ] [Thread-1 (]: 26 of 46 OK created sql view model analytics.int_order_shipments ............... [CREATE VIEW in 0.05s]
+16:10:37.974916 [debug] [Thread-3 (]: On model.commerce_analytics.int_user_subscriptions: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "rca_ref", "target_name": "sandbox", "node_id": "model.commerce_analytics.int_user_subscriptions"} */
+drop view if exists "inc_16_duplicate_raw_ea032340"."analytics"."int_user_subscriptions__dbt_backup" cascade
+16:10:37.975134 [debug] [Thread-1 (]: Finished running node model.commerce_analytics.int_order_shipments
+16:10:37.975264 [debug] [Thread-2 (]: SQL status: DROP VIEW in 0.000 seconds
+16:10:37.975767 [debug] [Thread-2 (]: On model.commerce_analytics.int_order_payments: Close
+16:10:37.975895 [debug] [Thread-3 (]: SQL status: DROP VIEW in 0.001 seconds
+16:10:37.976145 [info ] [Thread-2 (]: 27 of 46 OK created sql view model analytics.int_order_payments ................ [CREATE VIEW in 0.05s]
+16:10:37.976590 [debug] [Thread-3 (]: On model.commerce_analytics.int_user_subscriptions: Close
+16:10:37.976775 [debug] [Thread-2 (]: Finished running node model.commerce_analytics.int_order_payments
+16:10:37.977013 [info ] [Thread-3 (]: 28 of 46 OK created sql view model analytics.int_user_subscriptions ............ [CREATE VIEW in 0.04s]
+16:10:37.977244 [debug] [Thread-3 (]: Finished running node model.commerce_analytics.int_user_subscriptions
+16:10:37.977447 [debug] [Thread-4 (]: Began running node model.commerce_analytics.fct_orders
+16:10:37.977599 [info ] [Thread-4 (]: 29 of 46 SKIP relation analytics.fct_orders .................................... [SKIP]
+16:10:37.977745 [debug] [Thread-4 (]: Finished running node model.commerce_analytics.fct_orders
+16:10:37.977874 [debug] [Thread-7 (]: Marking all children of 'model.commerce_analytics.fct_orders' to be skipped because of status 'skipped'. 
+16:10:37.978217 [debug] [Thread-2 (]: Began running node test.commerce_analytics.not_null_fct_orders_net_order_cents.093a593fb7
+16:10:37.978377 [debug] [Thread-3 (]: Began running node test.commerce_analytics.not_null_fct_orders_order_id.4e687af8d0
+16:10:37.978514 [info ] [Thread-2 (]: 30 of 46 SKIP test not_null_fct_orders_net_order_cents ......................... [SKIP]
+16:10:37.978653 [debug] [Thread-1 (]: Began running node test.commerce_analytics.not_null_fct_orders_total_shipping_cost_cents.cb967b6115
+16:10:37.978771 [debug] [Thread-4 (]: Began running node test.commerce_analytics.relationships_stg_orders_order_id__order_id__ref_fct_orders_.689687ee9a
+16:10:37.978903 [info ] [Thread-3 (]: 31 of 46 SKIP test not_null_fct_orders_order_id ................................ [SKIP]
+16:10:37.979055 [debug] [Thread-2 (]: Finished running node test.commerce_analytics.not_null_fct_orders_net_order_cents.093a593fb7
+16:10:37.979188 [info ] [Thread-1 (]: 32 of 46 SKIP test not_null_fct_orders_total_shipping_cost_cents ............... [SKIP]
+16:10:37.979335 [info ] [Thread-4 (]: 33 of 46 SKIP test relationships_stg_orders_order_id__order_id__ref_fct_orders_  [SKIP]
+16:10:37.979474 [debug] [Thread-3 (]: Finished running node test.commerce_analytics.not_null_fct_orders_order_id.4e687af8d0
+16:10:37.979605 [debug] [Thread-2 (]: Began running node test.commerce_analytics.unique_fct_orders_order_id.523ddb6ce5
+16:10:37.979720 [debug] [Thread-7 (]: Marking all children of 'test.commerce_analytics.not_null_fct_orders_net_order_cents.093a593fb7' to be skipped because of status 'skipped'. 
+16:10:37.979853 [debug] [Thread-1 (]: Finished running node test.commerce_analytics.not_null_fct_orders_total_shipping_cost_cents.cb967b6115
+16:10:37.979990 [debug] [Thread-4 (]: Finished running node test.commerce_analytics.relationships_stg_orders_order_id__order_id__ref_fct_orders_.689687ee9a
+16:10:37.980133 [info ] [Thread-2 (]: 34 of 46 SKIP test unique_fct_orders_order_id .................................. [SKIP]
+16:10:37.980272 [debug] [Thread-7 (]: Marking all children of 'test.commerce_analytics.not_null_fct_orders_order_id.4e687af8d0' to be skipped because of status 'skipped'. 
+16:10:37.980439 [debug] [Thread-2 (]: Finished running node test.commerce_analytics.unique_fct_orders_order_id.523ddb6ce5
+16:10:37.980818 [debug] [Thread-7 (]: Marking all children of 'test.commerce_analytics.not_null_fct_orders_total_shipping_cost_cents.cb967b6115' to be skipped because of status 'skipped'. 
+16:10:37.980967 [debug] [Thread-7 (]: Marking all children of 'test.commerce_analytics.relationships_stg_orders_order_id__order_id__ref_fct_orders_.689687ee9a' to be skipped because of status 'skipped'. 
+16:10:37.981093 [debug] [Thread-7 (]: Marking all children of 'test.commerce_analytics.unique_fct_orders_order_id.523ddb6ce5' to be skipped because of status 'skipped'. 
+16:10:37.981310 [debug] [Thread-3 (]: Began running node model.commerce_analytics.fct_revenue_daily
+16:10:37.981442 [debug] [Thread-1 (]: Began running node model.commerce_analytics.mrt_cohort_retention
+16:10:37.981597 [debug] [Thread-4 (]: Began running node model.commerce_analytics.mrt_customer_ltv
+16:10:37.981847 [debug] [Thread-2 (]: Began running node model.commerce_analytics.mrt_finance_reconciliation
+16:10:37.981727 [info ] [Thread-3 (]: 35 of 46 SKIP relation analytics.fct_revenue_daily ............................. [SKIP]
+16:10:37.982006 [info ] [Thread-1 (]: 36 of 46 SKIP relation analytics.mrt_cohort_retention .......................... [SKIP]
+16:10:37.982153 [info ] [Thread-4 (]: 37 of 46 SKIP relation analytics.mrt_customer_ltv .............................. [SKIP]
+16:10:37.982301 [info ] [Thread-2 (]: 38 of 46 SKIP relation analytics.mrt_finance_reconciliation .................... [SKIP]
+16:10:37.982456 [debug] [Thread-3 (]: Finished running node model.commerce_analytics.fct_revenue_daily
+16:10:37.982590 [debug] [Thread-1 (]: Finished running node model.commerce_analytics.mrt_cohort_retention
+16:10:37.982735 [debug] [Thread-4 (]: Finished running node model.commerce_analytics.mrt_customer_ltv
+16:10:37.982875 [debug] [Thread-2 (]: Finished running node model.commerce_analytics.mrt_finance_reconciliation
+16:10:37.983003 [debug] [Thread-7 (]: Marking all children of 'model.commerce_analytics.fct_revenue_daily' to be skipped because of status 'skipped'. 
+16:10:37.983188 [debug] [Thread-7 (]: Marking all children of 'model.commerce_analytics.mrt_cohort_retention' to be skipped because of status 'skipped'. 
+16:10:37.983337 [debug] [Thread-7 (]: Marking all children of 'model.commerce_analytics.mrt_customer_ltv' to be skipped because of status 'skipped'. 
+16:10:37.983471 [debug] [Thread-7 (]: Marking all children of 'model.commerce_analytics.mrt_finance_reconciliation' to be skipped because of status 'skipped'. 
+16:10:37.983626 [debug] [Thread-3 (]: Began running node test.commerce_analytics.not_null_fct_revenue_daily_daily_grain_key.7007c3c5dc
+16:10:37.983771 [debug] [Thread-1 (]: Began running node test.commerce_analytics.not_null_fct_revenue_daily_net_revenue_cents.be95a47b55
+16:10:37.983904 [debug] [Thread-4 (]: Began running node test.commerce_analytics.unique_fct_revenue_daily_daily_grain_key.41e6fc3ad3
+16:10:37.984059 [info ] [Thread-3 (]: 39 of 46 SKIP test not_null_fct_revenue_daily_daily_grain_key .................. [SKIP]
+16:10:37.984210 [debug] [Thread-2 (]: Began running node test.commerce_analytics.not_null_mrt_customer_ltv_user_id.6a47a4a15a
+16:10:37.984345 [info ] [Thread-1 (]: 40 of 46 SKIP test not_null_fct_revenue_daily_net_revenue_cents ................ [SKIP]
+16:10:37.984484 [info ] [Thread-4 (]: 41 of 46 SKIP test unique_fct_revenue_daily_daily_grain_key .................... [SKIP]
+16:10:37.984631 [debug] [Thread-3 (]: Finished running node test.commerce_analytics.not_null_fct_revenue_daily_daily_grain_key.7007c3c5dc
+16:10:37.984760 [info ] [Thread-2 (]: 42 of 46 SKIP test not_null_mrt_customer_ltv_user_id ........................... [SKIP]
+16:10:37.984900 [debug] [Thread-1 (]: Finished running node test.commerce_analytics.not_null_fct_revenue_daily_net_revenue_cents.be95a47b55
+16:10:37.985032 [debug] [Thread-4 (]: Finished running node test.commerce_analytics.unique_fct_revenue_daily_daily_grain_key.41e6fc3ad3
+16:10:37.985162 [debug] [Thread-3 (]: Began running node test.commerce_analytics.unique_mrt_customer_ltv_user_id.335295d9c1
+16:10:37.985270 [debug] [Thread-7 (]: Marking all children of 'test.commerce_analytics.not_null_fct_revenue_daily_daily_grain_key.7007c3c5dc' to be skipped because of status 'skipped'. 
+16:10:37.985392 [debug] [Thread-2 (]: Finished running node test.commerce_analytics.not_null_mrt_customer_ltv_user_id.6a47a4a15a
+16:10:37.985526 [debug] [Thread-1 (]: Began running node test.commerce_analytics.not_null_mrt_finance_reconciliation_order_id.bc0a00bd23
+16:10:37.985661 [debug] [Thread-4 (]: Began running node test.commerce_analytics.relationships_mrt_finance_reconciliation_order_id__order_id__ref_stg_orders_.ba3bdf2f78
+16:10:37.985808 [info ] [Thread-3 (]: 43 of 46 SKIP test unique_mrt_customer_ltv_user_id ............................. [SKIP]
+16:10:37.985959 [debug] [Thread-7 (]: Marking all children of 'test.commerce_analytics.not_null_fct_revenue_daily_net_revenue_cents.be95a47b55' to be skipped because of status 'skipped'. 
+16:10:37.986094 [debug] [Thread-2 (]: Began running node test.commerce_analytics.unique_mrt_finance_reconciliation_order_id.5afd88f4ec
+16:10:37.986226 [info ] [Thread-1 (]: 44 of 46 SKIP test not_null_mrt_finance_reconciliation_order_id ................ [SKIP]
+16:10:37.986368 [info ] [Thread-4 (]: 45 of 46 SKIP test relationships_mrt_finance_reconciliation_order_id__order_id__ref_stg_orders_  [SKIP]
+16:10:37.986508 [debug] [Thread-3 (]: Finished running node test.commerce_analytics.unique_mrt_customer_ltv_user_id.335295d9c1
+16:10:37.986633 [debug] [Thread-7 (]: Marking all children of 'test.commerce_analytics.unique_fct_revenue_daily_daily_grain_key.41e6fc3ad3' to be skipped because of status 'skipped'. 
+16:10:37.986763 [info ] [Thread-2 (]: 46 of 46 SKIP test unique_mrt_finance_reconciliation_order_id .................. [SKIP]
+16:10:37.986918 [debug] [Thread-1 (]: Finished running node test.commerce_analytics.not_null_mrt_finance_reconciliation_order_id.bc0a00bd23
+16:10:37.987052 [debug] [Thread-4 (]: Finished running node test.commerce_analytics.relationships_mrt_finance_reconciliation_order_id__order_id__ref_stg_orders_.ba3bdf2f78
+16:10:37.987199 [debug] [Thread-7 (]: Marking all children of 'test.commerce_analytics.not_null_mrt_customer_ltv_user_id.6a47a4a15a' to be skipped because of status 'skipped'. 
+16:10:37.987343 [debug] [Thread-2 (]: Finished running node test.commerce_analytics.unique_mrt_finance_reconciliation_order_id.5afd88f4ec
+16:10:37.987492 [debug] [Thread-7 (]: Marking all children of 'test.commerce_analytics.unique_mrt_customer_ltv_user_id.335295d9c1' to be skipped because of status 'skipped'. 
+16:10:37.987627 [debug] [Thread-7 (]: Marking all children of 'test.commerce_analytics.not_null_mrt_finance_reconciliation_order_id.bc0a00bd23' to be skipped because of status 'skipped'. 
+16:10:37.987740 [debug] [Thread-7 (]: Marking all children of 'test.commerce_analytics.relationships_mrt_finance_reconciliation_order_id__order_id__ref_stg_orders_.ba3bdf2f78' to be skipped because of status 'skipped'. 
+16:10:37.987852 [debug] [Thread-7 (]: Marking all children of 'test.commerce_analytics.unique_mrt_finance_reconciliation_order_id.5afd88f4ec' to be skipped because of status 'skipped'. 
+16:10:37.988357 [debug] [MainThread]: On master: COMMIT
+16:10:37.988481 [debug] [MainThread]: Using postgres connection "master"
+16:10:37.988608 [debug] [MainThread]: On master: COMMIT
+16:10:37.988712 [debug] [MainThread]: Opening a new connection, currently in state closed
+16:10:37.991558 [debug] [MainThread]: SQL status: COMMIT in 0.003 seconds
+16:10:37.991692 [debug] [MainThread]: On master: Close
+16:10:37.991851 [debug] [MainThread]: Connection 'master' was properly closed.
+16:10:37.991954 [debug] [MainThread]: Connection 'model.commerce_analytics.int_order_shipments' was properly closed.
+16:10:37.992071 [debug] [MainThread]: Connection 'model.commerce_analytics.int_order_payments' was properly closed.
+16:10:37.992193 [debug] [MainThread]: Connection 'model.commerce_analytics.int_user_subscriptions' was properly closed.
+16:10:37.992333 [debug] [MainThread]: Connection 'test.commerce_analytics.unique_stg_users_user_id.c2ff477e6b' was properly closed.
+16:10:37.992555 [info ] [MainThread]: 
+16:10:37.992719 [info ] [MainThread]: Finished running 5 table models, 32 data tests, 9 view models in 0 hours 0 minutes and 0.31 seconds (0.31s).
+16:10:37.994245 [debug] [MainThread]: Command end result
+16:10:38.061653 [debug] [MainThread]: Wrote artifact WritableManifest to /var/folders/3g/45glb5cn1fq5zh7vn28ljmg80000gn/T/rca_gen_inc_16_dup_2fngqe53/project/target/manifest.json
+16:10:38.062813 [debug] [MainThread]: Wrote artifact SemanticManifest to /var/folders/3g/45glb5cn1fq5zh7vn28ljmg80000gn/T/rca_gen_inc_16_dup_2fngqe53/project/target/semantic_manifest.json
+16:10:38.063623 [debug] [MainThread]: Wrote artifact OsiDocument to /var/folders/3g/45glb5cn1fq5zh7vn28ljmg80000gn/T/rca_gen_inc_16_dup_2fngqe53/project/target/osi_document.json
+16:10:38.066857 [debug] [MainThread]: Wrote artifact RunExecutionResult to /var/folders/3g/45glb5cn1fq5zh7vn28ljmg80000gn/T/rca_gen_inc_16_dup_2fngqe53/project/target/run_results.json
+16:10:38.066997 [info ] [MainThread]: 
+16:10:38.067137 [info ] [MainThread]: Completed with 1 error, 0 partial successes, and 0 warnings:
+16:10:38.067250 [info ] [MainThread]: 
+16:10:38.067386 [error] [MainThread]: [ERROR]: in test unique_stg_orders_order_id (models/staging/schema.yml)
+16:10:38.067512 [error] [MainThread]:   Got 1 result, configured to fail if != 0
+16:10:38.067609 [info ] [MainThread]: 
+16:10:38.067724 [info ] [MainThread]:   compiled code at /var/folders/3g/45glb5cn1fq5zh7vn28ljmg80000gn/T/rca_gen_inc_16_dup_2fngqe53/project/target/compiled/commerce_analytics/models/staging/schema.yml/unique_stg_orders_order_id.sql
+16:10:38.067835 [info ] [MainThread]: 
+16:10:38.067958 [info ] [MainThread]: Done. PASS=27 WARN=0 ERROR=1 SKIP=18 NO-OP=0 REUSED=0 TOTAL=46
+16:10:38.069503 [debug] [MainThread]: Resource report: {"command_name": "build", "command_success": false, "command_wall_clock_time": 1.2445283, "process_in_blocks": "0", "process_kernel_time": 0.16479, "process_mem_max_rss": "160759808", "process_out_blocks": "0", "process_user_time": 1.584899}
+16:10:38.069690 [debug] [MainThread]: Command `dbt build` failed at 16:10:38.069658 after 1.24 seconds
+16:10:38.069837 [debug] [MainThread]: Flushing usage events
+
+--- CLI OUTPUT ---
+10:40:36  Running with dbt=1.12.6
+10:40:36  Registered adapter: postgres=1.11.0
+10:40:37  Found 14 models, 32 data tests, 6 sources, 477 macros
+10:40:37  
+10:40:37  Concurrency: 4 threads (target='sandbox')
+10:40:37  
+10:40:37  1 of 46 START sql view model analytics.stg_orders .............................. [RUN]
+10:40:37  2 of 46 START sql view model analytics.stg_payments ............................ [RUN]
+10:40:37  3 of 46 START sql view model analytics.stg_refunds ............................. [RUN]
+10:40:37  4 of 46 START sql view model analytics.stg_shipments ........................... [RUN]
+10:40:37  3 of 46 OK created sql view model analytics.stg_refunds ........................ [CREATE VIEW in 0.05s]
+10:40:37  2 of 46 OK created sql view model analytics.stg_payments ....................... [CREATE VIEW in 0.05s]
+10:40:37  4 of 46 OK created sql view model analytics.stg_shipments ...................... [CREATE VIEW in 0.05s]
+10:40:37  1 of 46 OK created sql view model analytics.stg_orders ......................... [CREATE VIEW in 0.05s]
+10:40:37  5 of 46 START sql view model analytics.stg_subscriptions ....................... [RUN]
+10:40:37  6 of 46 START sql view model analytics.stg_users ............................... [RUN]
+10:40:37  7 of 46 START test not_null_stg_refunds_refund_id .............................. [RUN]
+10:40:37  8 of 46 START test unique_stg_refunds_refund_id ................................ [RUN]
+10:40:37  7 of 46 PASS not_null_stg_refunds_refund_id .................................... [PASS in 0.03s]
+10:40:37  8 of 46 PASS unique_stg_refunds_refund_id ...................................... [PASS in 0.03s]
+10:40:37  9 of 46 START test accepted_values_stg_payments_payment_method__card__ach__wire  [RUN]
+10:40:37  10 of 46 START test not_null_stg_payments_amount_cents ......................... [RUN]
+10:40:37  5 of 46 OK created sql view model analytics.stg_subscriptions .................. [CREATE VIEW in 0.04s]
+10:40:37  6 of 46 OK created sql view model analytics.stg_users .......................... [CREATE VIEW in 0.04s]
+10:40:37  11 of 46 START test not_null_stg_payments_payment_id ........................... [RUN]
+10:40:37  12 of 46 START test not_null_stg_shipments_shipment_id ......................... [RUN]
+10:40:37  10 of 46 PASS not_null_stg_payments_amount_cents ............................... [PASS in 0.02s]
+10:40:37  9 of 46 PASS accepted_values_stg_payments_payment_method__card__ach__wire ...... [PASS in 0.02s]
+10:40:37  11 of 46 PASS not_null_stg_payments_payment_id ................................. [PASS in 0.01s]
+10:40:37  13 of 46 START test unique_stg_payments_payment_id ............................. [RUN]
+10:40:37  12 of 46 PASS not_null_stg_shipments_shipment_id ............................... [PASS in 0.01s]
+10:40:37  14 of 46 START test unique_stg_shipments_shipment_id ........................... [RUN]
+10:40:37  15 of 46 START test assert_discount_rate_not_truncated ......................... [RUN]
+10:40:37  16 of 46 START test assert_orders_non_empty .................................... [RUN]
+10:40:37  14 of 46 PASS unique_stg_shipments_shipment_id ................................. [PASS in 0.02s]
+10:40:37  13 of 46 PASS unique_stg_payments_payment_id ................................... [PASS in 0.02s]
+10:40:37  15 of 46 PASS assert_discount_rate_not_truncated ............................... [PASS in 0.01s]
+10:40:37  16 of 46 PASS assert_orders_non_empty .......................................... [PASS in 0.01s]
+10:40:37  17 of 46 START test not_null_stg_orders_order_id ............................... [RUN]
+10:40:37  18 of 46 START test not_null_stg_orders_user_id ................................ [RUN]
+10:40:37  19 of 46 START test relationships_stg_refunds_order_id__order_id__ref_stg_orders_  [RUN]
+10:40:37  20 of 46 START test unique_stg_orders_order_id ................................. [RUN]
+10:40:37  18 of 46 PASS not_null_stg_orders_user_id ...................................... [PASS in 0.02s]
+10:40:37  17 of 46 PASS not_null_stg_orders_order_id ..................................... [PASS in 0.02s]
+10:40:37  19 of 46 PASS relationships_stg_refunds_order_id__order_id__ref_stg_orders_ .... [PASS in 0.02s]
+10:40:37  20 of 46 FAIL 1 unique_stg_orders_order_id ..................................... [FAIL 1 in 0.02s]
+10:40:37  21 of 46 START test not_null_stg_subscriptions_subscription_id ................. [RUN]
+10:40:37  22 of 46 START test unique_stg_subscriptions_subscription_id ................... [RUN]
+10:40:37  23 of 46 START test not_null_stg_users_email ................................... [RUN]
+10:40:37  24 of 46 START test not_null_stg_users_user_id ................................. [RUN]
+10:40:37  22 of 46 PASS unique_stg_subscriptions_subscription_id ......................... [PASS in 0.02s]
+10:40:37  21 of 46 PASS not_null_stg_subscriptions_subscription_id ....................... [PASS in 0.02s]
+10:40:37  24 of 46 PASS not_null_stg_users_user_id ....................................... [PASS in 0.02s]
+10:40:37  23 of 46 PASS not_null_stg_users_email ......................................... [PASS in 0.02s]
+10:40:37  25 of 46 START test unique_stg_users_user_id ................................... [RUN]
+10:40:37  26 of 46 START sql view model analytics.int_order_shipments .................... [RUN]
+10:40:37  27 of 46 START sql view model analytics.int_order_payments ..................... [RUN]
+10:40:37  28 of 46 START sql view model analytics.int_user_subscriptions ................. [RUN]
+10:40:37  25 of 46 PASS unique_stg_users_user_id ......................................... [PASS in 0.04s]
+10:40:37  26 of 46 OK created sql view model analytics.int_order_shipments ............... [CREATE VIEW in 0.05s]
+10:40:37  27 of 46 OK created sql view model analytics.int_order_payments ................ [CREATE VIEW in 0.05s]
+10:40:37  28 of 46 OK created sql view model analytics.int_user_subscriptions ............ [CREATE VIEW in 0.04s]
+10:40:37  29 of 46 SKIP relation analytics.fct_orders .................................... [SKIP]
+10:40:37  30 of 46 SKIP test not_null_fct_orders_net_order_cents ......................... [SKIP]
+10:40:37  31 of 46 SKIP test not_null_fct_orders_order_id ................................ [SKIP]
+10:40:37  32 of 46 SKIP test not_null_fct_orders_total_shipping_cost_cents ............... [SKIP]
+10:40:37  33 of 46 SKIP test relationships_stg_orders_order_id__order_id__ref_fct_orders_  [SKIP]
+10:40:37  34 of 46 SKIP test unique_fct_orders_order_id .................................. [SKIP]
+10:40:37  35 of 46 SKIP relation analytics.fct_revenue_daily ............................. [SKIP]
+10:40:37  36 of 46 SKIP relation analytics.mrt_cohort_retention .......................... [SKIP]
+10:40:37  37 of 46 SKIP relation analytics.mrt_customer_ltv .............................. [SKIP]
+10:40:37  38 of 46 SKIP relation analytics.mrt_finance_reconciliation .................... [SKIP]
+10:40:37  39 of 46 SKIP test not_null_fct_revenue_daily_daily_grain_key .................. [SKIP]
+10:40:37  40 of 46 SKIP test not_null_fct_revenue_daily_net_revenue_cents ................ [SKIP]
+10:40:37  41 of 46 SKIP test unique_fct_revenue_daily_daily_grain_key .................... [SKIP]
+10:40:37  42 of 46 SKIP test not_null_mrt_customer_ltv_user_id ........................... [SKIP]
+10:40:37  43 of 46 SKIP test unique_mrt_customer_ltv_user_id ............................. [SKIP]
+10:40:37  44 of 46 SKIP test not_null_mrt_finance_reconciliation_order_id ................ [SKIP]
+10:40:37  45 of 46 SKIP test relationships_mrt_finance_reconciliation_order_id__order_id__ref_stg_orders_  [SKIP]
+10:40:37  46 of 46 SKIP test unique_mrt_finance_reconciliation_order_id .................. [SKIP]
+10:40:37  
+10:40:37  Finished running 5 table models, 32 data tests, 9 view models in 0 hours 0 minutes and 0.31 seconds (0.31s).
+10:40:38  
+10:40:38  Completed with 1 error, 0 partial successes, and 0 warnings:
+10:40:38  
+10:40:38  [ERROR]: in test unique_stg_orders_order_id (models/staging/schema.yml)
+10:40:38    Got 1 result, configured to fail if != 0
+10:40:38  
+10:40:38    compiled code at /var/folders/3g/45glb5cn1fq5zh7vn28ljmg80000gn/T/rca_gen_inc_16_dup_2fngqe53/project/target/compiled/commerce_analytics/models/staging/schema.yml/unique_stg_orders_order_id.sql
+10:40:38  
+10:40:38  Done. PASS=27 WARN=0 ERROR=1 SKIP=18 NO-OP=0 REUSED=0 TOTAL=46

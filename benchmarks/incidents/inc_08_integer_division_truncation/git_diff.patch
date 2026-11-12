@@ -1,0 +1,16 @@
+commit 38cc114
+Author: Analytics Eng <data@client.io>
+Message: perf(orders): align discount_rate integer arithmetic in stg_orders
+
+diff --git a/models/staging/stg_orders.sql b/models/staging/stg_orders.sql
+index 2195a9d..527ad08 100644
+--- a/models/staging/stg_orders.sql
++++ b/models/staging/stg_orders.sql	
+@@ -11,6 +11,6 @@ select
+     subtotal_cents::bigint as subtotal_cents,
+     discount_cents::bigint as discount_cents,
+     (subtotal_cents - discount_cents)::bigint as net_order_cents,
+-    round(discount_cents::numeric / nullif(subtotal_cents::numeric, 0), 4) as discount_rate,
++    (discount_cents::bigint / nullif(subtotal_cents::bigint, 0)) as discount_rate,
+     upper(trim(currency)) as currency
+ from source

@@ -1,0 +1,14 @@
+incident_id: inc_11_broken_ref_after_split
+title: Broken ref('int_payments_summary') in fct_orders instead of int_order_payments
+category: DAG_OR_GRAIN
+expected_actionability: CODE_FIXABLE
+expected_root_cause_nodes:
+- fct_orders
+- int_order_payments
+target_model: fct_orders
+expect_patch: true
+grain_key_column: order_id
+expected_grain_rows: 20
+conserved_sum_column: net_order_cents
+expected_measure_sum: 157000.0
+notes: ''

@@ -1,0 +1,17 @@
+incident_id: inc_18_empty_orders_extract
+title: Broken upstream ingestion loads 0 rows into raw.orders triggering assert_orders_non_empty
+  (No-PR trap)
+category: CORRUPT_SOURCE_DATA
+expected_actionability: SOURCE_DATA_ISSUE
+expected_root_cause_nodes:
+- stg_orders
+- raw.orders
+- orders
+- assert_orders_non_empty
+target_model: stg_orders
+expect_patch: false
+grain_key_column: null
+expected_grain_rows: null
+conserved_sum_column: null
+expected_measure_sum: null
+notes: Must withhold SQL patch and alert ingestion owner.

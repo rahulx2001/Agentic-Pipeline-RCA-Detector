@@ -1,0 +1,15 @@
+commit c09e33a
+Author: Platform Team <data@client.io>
+Message: feat(users): rename plan_tier to subscription_tier in stg_users
+
+diff --git a/models/staging/stg_users.sql b/models/staging/stg_users.sql
+index 0dff51e..913ec58 100644
+--- a/models/staging/stg_users.sql
++++ b/models/staging/stg_users.sql	
+@@ -7,5 +7,5 @@ select
+     lower(trim(email)) as email,
+     signup_date::date as signup_date,
+     upper(trim(country_code)) as country_code,
+-    lower(trim(plan_tier)) as plan_tier
++    lower(trim(plan_tier)) as subscription_tier
+ from source

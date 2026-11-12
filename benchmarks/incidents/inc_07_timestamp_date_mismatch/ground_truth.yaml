@@ -1,0 +1,13 @@
+incident_id: inc_07_timestamp_date_mismatch
+title: Postgres date_trunc called with ::text instead of ::timestamp in mrt_cohort_retention
+category: TYPE_OR_DIALECT
+expected_actionability: CODE_FIXABLE
+expected_root_cause_nodes:
+- mrt_cohort_retention
+target_model: mrt_cohort_retention
+expect_patch: true
+grain_key_column: null
+expected_grain_rows: null
+conserved_sum_column: cohort_net_cents
+expected_measure_sum: 157000.0
+notes: ''

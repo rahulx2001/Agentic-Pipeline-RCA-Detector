@@ -1,0 +1,16 @@
+commit f109c22
+Author: Carrier Sync <elt@client.io>
+Message: docs(sources): note currency prefix in raw.shipments.shipping_cost_cents
+
+diff --git a/models/staging/sources.yml b/models/staging/sources.yml
+index 4c3738e..d49fdd6 100644
+--- a/models/staging/sources.yml
++++ b/models/staging/sources.yml	
+@@ -34,6 +34,7 @@ sources:
+           - name: order_id
+           - name: carrier
+           - name: shipping_cost_cents
++            description: "Cent amount prefixed with currency symbol e.g. $900"
+           - name: shipped_at
+       - name: subscriptions
+         columns:

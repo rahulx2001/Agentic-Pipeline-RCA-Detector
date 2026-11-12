@@ -1,0 +1,16 @@
+commit 44ef772
+Author: BI Analyst <bi@client.io>
+Message: feat(revenue): expose order_status in fct_revenue_daily
+
+diff --git a/models/marts/fct_revenue_daily.sql b/models/marts/fct_revenue_daily.sql
+index db3dfaf..9cc2f34 100644
+--- a/models/marts/fct_revenue_daily.sql
++++ b/models/marts/fct_revenue_daily.sql	
+@@ -6,6 +6,7 @@ select
+     md5(order_date::text || '|' || country_code) as daily_grain_key,
+     order_date,
+     country_code,
++    order_status,
+     count(*)::int as order_count,
+     sum(subtotal_cents)::bigint as gross_revenue_cents,
+     sum(net_order_cents)::bigint as net_revenue_cents,

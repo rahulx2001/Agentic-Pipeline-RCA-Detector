@@ -1,0 +1,21 @@
+
+
+============================== 16:10:42.962251 | 20148f02-bb6d-4cd6-a88b-c95baebc422c ==============================
+16:10:42.962251 [info ] [MainThread]: Running with dbt=1.12.6
+16:10:42.964319 [debug] [MainThread]: running dbt with arguments {'warn_error': 'None', 'target_path': '/var/folders/3g/45glb5cn1fq5zh7vn28ljmg80000gn/T/rca_gen_inc_19_mis_wafmg6ol/project/target', 'use_experimental_parser': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_format': 'default', 'introspect': 'True', 'partial_parse': 'False', 'cache_selected_only': 'False', 'printer_width': '80', 'version_check': 'True', 'indirect_selection': 'eager', 'maximum_seed_size_mib': '1', 'no_print': 'None', 'debug': 'False', 'static_parser': 'True', 'profiles_dir': '/var/folders/3g/45glb5cn1fq5zh7vn28ljmg80000gn/T/rca_gen_inc_19_mis_wafmg6ol/profiles', 'invocation_command': 'dbt --no-use-colors --log-path /var/folders/3g/45glb5cn1fq5zh7vn28ljmg80000gn/T/rca_gen_inc_19_mis_wafmg6ol/project/logs build --project-dir /var/folders/3g/45glb5cn1fq5zh7vn28ljmg80000gn/T/rca_gen_inc_19_mis_wafmg6ol/project --profiles-dir /var/folders/3g/45glb5cn1fq5zh7vn28ljmg80000gn/T/rca_gen_inc_19_mis_wafmg6ol/profiles --target-path /var/folders/3g/45glb5cn1fq5zh7vn28ljmg80000gn/T/rca_gen_inc_19_mis_wafmg6ol/project/target', 'send_anonymous_usage_stats': 'False', 'write_json': 'True', 'fail_fast': 'False', 'log_cache_events': 'False', 'hints_enabled': 'True', 'use_colors': 'False', 'log_path': '/private/var/folders/3g/45glb5cn1fq5zh7vn28ljmg80000gn/T/rca_gen_inc_19_mis_wafmg6ol/project/logs', 'empty': 'False', 'quiet': 'False'}
+16:10:43.052178 [info ] [MainThread]: Registered adapter: postgres=1.11.0
+16:10:43.098656 [debug] [MainThread]: checksum: 47df3088cb427df3181a177bdb8974881d818ae42a39a2ac1408f73b07bb853a, vars: {}, profile: rca_ref, target: sandbox, version: 1.12.6
+16:10:43.099016 [debug] [MainThread]: Partial parsing not enabled
+16:10:43.435835 [error] [MainThread]: [ERROR]: Encountered an error:
+Parsing Error
+  Env var required but not provided: 'DBT_BILLING_CUTOFF_DATE'
+16:10:43.437184 [debug] [MainThread]: Resource report: {"command_name": "build", "command_success": false, "command_wall_clock_time": 0.5105816, "process_in_blocks": "0", "process_kernel_time": 0.124036, "process_mem_max_rss": "134823936", "process_out_blocks": "0", "process_user_time": 0.979614}
+16:10:43.437381 [debug] [MainThread]: Command `dbt build` failed at 16:10:43.437347 after 0.51 seconds
+16:10:43.437519 [debug] [MainThread]: Flushing usage events
+
+--- CLI OUTPUT ---
+10:40:42  Running with dbt=1.12.6
+10:40:43  Registered adapter: postgres=1.11.0
+10:40:43  [ERROR]: Encountered an error:
+Parsing Error
+  Env var required but not provided: 'DBT_BILLING_CUTOFF_DATE'

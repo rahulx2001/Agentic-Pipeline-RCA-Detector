@@ -1,0 +1,17 @@
+commit 67bc210
+Author: Analytics Eng <data@client.io>
+Message: wip(orders): wire payment summary ref in fct_orders
+
+diff --git a/models/marts/fct_orders.sql b/models/marts/fct_orders.sql
+index 2170d90..40a14a4 100644
+--- a/models/marts/fct_orders.sql
++++ b/models/marts/fct_orders.sql	
+@@ -8,7 +8,7 @@ users as (
+ ),
+ 
+ payments as (
+-    select * from {{ ref('int_order_payments') }}
++    select * from {{ ref('int_payments_summary') }}
+ ),
+ 
+ shipments as (

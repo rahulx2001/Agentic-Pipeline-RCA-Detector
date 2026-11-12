@@ -1,0 +1,14 @@
+incident_id: inc_13_daily_revenue_grain_collision
+title: daily_grain_key omits country_code causing duplicate surrogate keys on multi-country
+  dates
+category: DAG_OR_GRAIN
+expected_actionability: CODE_FIXABLE
+expected_root_cause_nodes:
+- fct_revenue_daily
+target_model: fct_revenue_daily
+expect_patch: true
+grain_key_column: daily_grain_key
+expected_grain_rows: null
+conserved_sum_column: net_revenue_cents
+expected_measure_sum: 157000.0
+notes: ''

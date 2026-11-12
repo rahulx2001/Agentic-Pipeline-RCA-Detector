@@ -1,0 +1,17 @@
+commit 73fe008
+Author: Analytics Eng <data@client.io>
+Message: refactor(orders): tighten join on payments in fct_orders
+
+diff --git a/models/marts/fct_orders.sql b/models/marts/fct_orders.sql
+index 2170d90..e2abe72 100644
+--- a/models/marts/fct_orders.sql
++++ b/models/marts/fct_orders.sql	
+@@ -43,7 +43,7 @@ select
+ from orders o
+ inner join users u
+     on o.user_id = u.user_id
+-left join payments p
++inner join payments p
+     on o.order_id = p.order_id
+ left join shipments s
+     on o.order_id = s.order_id

@@ -1,0 +1,51 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: users
+        columns:
+          - name: user_id
+          - name: email
+          - name: signup_date
+          - name: iso_country_code
+          - name: plan_tier
+      - name: orders
+        columns:
+          - name: order_id
+          - name: user_id
+          - name: order_ts
+          - name: status
+          - name: subtotal_cents
+          - name: discount_cents
+          - name: currency
+      - name: payments
+        columns:
+          - name: payment_id
+          - name: order_id
+          - name: payment_method
+          - name: payment_status
+          - name: amount_cents
+          - name: paid_at
+      - name: shipments
+        columns:
+          - name: shipment_id
+          - name: order_id
+          - name: carrier
+          - name: shipping_cost_cents
+          - name: shipped_at
+      - name: subscriptions
+        columns:
+          - name: subscription_id
+          - name: user_id
+          - name: monthly_price_cents
+          - name: started_at
+          - name: sub_status
+      - name: refunds
+        columns:
+          - name: refund_id
+          - name: order_id
+          - name: refund_cents
+          - name: reason
+          - name: refunded_at

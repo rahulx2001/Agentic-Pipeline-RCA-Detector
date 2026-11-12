@@ -1,0 +1,69 @@
+commit a81f2c9
+Author: Analytics Eng <data@client.io>
+Message: refactor(staging): standardize stg_users key as customer_id
+
+diff --git a/models/marts/mrt_cohort_retention.sql b/models/marts/mrt_cohort_retention.sql
+index e12aa4d..5cce12c 100644
+--- a/models/marts/mrt_cohort_retention.sql
++++ b/models/marts/mrt_cohort_retention.sql	
+@@ -9,10 +9,10 @@ orders as (
+ select
+     date_trunc('month', u.signup_date::timestamp)::date as cohort_month,
+     date_trunc('month', o.order_date::timestamp)::date as activity_month,
+-    count(distinct u.user_id)::int as active_users,
++    count(distinct u.customer_id)::int as active_users,
+     count(o.order_id)::int as cohort_orders,
+     coalesce(sum(o.net_order_cents), 0)::bigint as cohort_net_cents
+ from users u
+ left join orders o
+-    on u.user_id = o.user_id
++    on u.customer_id = o.user_id
+ group by 1, 2
+diff --git a/models/marts/mrt_customer_ltv.sql b/models/marts/mrt_customer_ltv.sql
+index e94178b..61e40f4 100644
+--- a/models/marts/mrt_customer_ltv.sql
++++ b/models/marts/mrt_customer_ltv.sql	
+@@ -17,7 +17,7 @@ subs as (
+ )
+ 
+ select
+-    u.user_id,
++    u.customer_id as user_id,
+     u.email,
+     u.country_code,
+     u.plan_tier,
+@@ -28,6 +28,6 @@ select
+     coalesce(s.active_mrr_cents, 0)::bigint as active_mrr_cents
+ from users u
+ left join order_totals ot
+-    on u.user_id = ot.user_id
++    on u.customer_id = ot.user_id
+ left join subs s
+-    on u.user_id = s.user_id
++    on u.customer_id = s.user_id
+diff --git a/models/staging/schema.yml b/models/staging/schema.yml
+index a74c9d6..b86ff52 100644
+--- a/models/staging/schema.yml
++++ b/models/staging/schema.yml	
+@@ -3,7 +3,7 @@ version: 2
+ models:
+   - name: stg_users
+     columns:
+-      - name: user_id
++      - name: customer_id
+         tests:
+           - unique
+           - not_null
+diff --git a/models/staging/stg_users.sql b/models/staging/stg_users.sql
+index 0dff51e..01eb06c 100644
+--- a/models/staging/stg_users.sql
++++ b/models/staging/stg_users.sql	
+@@ -3,7 +3,7 @@ with source as (
+ )
+ 
+ select
+-    user_id,
++    user_id as customer_id,
+     lower(trim(email)) as email,
+     signup_date::date as signup_date,
+     upper(trim(country_code)) as country_code,

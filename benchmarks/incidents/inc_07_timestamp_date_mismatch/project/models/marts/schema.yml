@@ -1,0 +1,43 @@
+version: 2
+
+models:
+  - name: fct_orders
+    columns:
+      - name: order_id
+        tests:
+          - unique
+          - not_null
+      - name: net_order_cents
+        tests:
+          - not_null
+      - name: total_shipping_cost_cents
+        tests:
+          - not_null
+
+  - name: fct_revenue_daily
+    columns:
+      - name: daily_grain_key
+        tests:
+          - unique
+          - not_null
+      - name: net_revenue_cents
+        tests:
+          - not_null
+
+  - name: mrt_customer_ltv
+    columns:
+      - name: user_id
+        tests:
+          - unique
+          - not_null
+
+  - name: mrt_finance_reconciliation
+    columns:
+      - name: order_id
+        tests:
+          - unique
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_orders')
+                field: order_id

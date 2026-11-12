@@ -1,0 +1,17 @@
+commit b14d90e
+Author: Analytics Eng <data@client.io>
+Message: refactor(payments): rename internal rollup column to settled_amount_cents
+
+diff --git a/models/intermediate/int_order_payments.sql b/models/intermediate/int_order_payments.sql
+index 43aed08..f678b83 100644
+--- a/models/intermediate/int_order_payments.sql
++++ b/models/intermediate/int_order_payments.sql	
+@@ -5,7 +5,7 @@ with payments as (
+ payment_rollup as (
+     select
+         order_id,
+-        sum(case when payment_status = 'captured' then amount_cents else 0 end)::bigint as paid_amount_cents,
++        sum(case when payment_status = 'captured' then amount_cents else 0 end)::bigint as settled_amount_cents,
+         sum(amount_cents)::bigint as gross_payment_cents,
+         count(*)::int as payment_count,
+         min(payment_method) as primary_payment_method,

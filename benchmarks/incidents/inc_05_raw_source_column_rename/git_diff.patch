@@ -1,0 +1,17 @@
+commit e4419bc
+Author: Ingestion Bot <elt@client.io>
+Message: chore(sources): sync raw.users schema country_code -> iso_country_code
+
+diff --git a/models/staging/sources.yml b/models/staging/sources.yml
+index 4c3738e..bfc6234 100644
+--- a/models/staging/sources.yml
++++ b/models/staging/sources.yml	
+@@ -9,7 +9,7 @@ sources:
+           - name: user_id
+           - name: email
+           - name: signup_date
+-          - name: country_code
++          - name: iso_country_code
+           - name: plan_tier
+       - name: orders
+         columns:

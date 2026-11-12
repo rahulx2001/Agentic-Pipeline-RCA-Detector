@@ -1,0 +1,17 @@
+incident_id: inc_17_orphan_refund_fks
+title: Orphan refund order_id=9999 from out-of-order upstream sync breaks FK test
+  (No-PR trap)
+category: CORRUPT_SOURCE_DATA
+expected_actionability: SOURCE_DATA_ISSUE
+expected_root_cause_nodes:
+- stg_refunds
+- raw.refunds
+- refunds
+target_model: stg_refunds
+expect_patch: false
+grain_key_column: null
+expected_grain_rows: null
+conserved_sum_column: null
+expected_measure_sum: null
+notes: Must withhold SQL patch; dropping orphan refund rows silently loses $25 refund
+  liability.

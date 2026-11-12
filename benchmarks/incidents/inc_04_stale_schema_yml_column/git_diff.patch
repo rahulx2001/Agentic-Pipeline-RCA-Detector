@@ -1,0 +1,30 @@
+commit d72a411
+Author: Analytics Eng <data@client.io>
+Message: refactor(shipping): standardize shipping_fee_cents column name
+
+diff --git a/models/intermediate/int_order_shipments.sql b/models/intermediate/int_order_shipments.sql
+index b543201..dcd3a19 100644
+--- a/models/intermediate/int_order_shipments.sql
++++ b/models/intermediate/int_order_shipments.sql	
+@@ -5,7 +5,7 @@ with shipments as (
+ select
+     order_id,
+     count(*)::int as shipment_count,
+-    sum(shipping_cost_cents)::bigint as total_shipping_cost_cents,
++    sum(shipping_cost_cents)::bigint as shipping_fee_cents,
+     min(shipped_at) as first_shipped_at,
+     max(shipped_at) as last_shipped_at
+ from shipments
+diff --git a/models/marts/fct_orders.sql b/models/marts/fct_orders.sql
+index 2170d90..1193265 100644
+--- a/models/marts/fct_orders.sql
++++ b/models/marts/fct_orders.sql	
+@@ -38,7 +38,7 @@ select
+     coalesce(p.paid_amount_cents, 0)::bigint as paid_amount_cents,
+     coalesce(p.gross_payment_cents, 0)::bigint as gross_payment_cents,
+     coalesce(s.shipment_count, 0)::int as shipment_count,
+-    coalesce(s.total_shipping_cost_cents, 0)::bigint as total_shipping_cost_cents,
++    coalesce(s.shipping_fee_cents, 0)::bigint as shipping_fee_cents,
+     coalesce(r.refunded_cents, 0)::bigint as refunded_cents
+ from orders o
+ inner join users u

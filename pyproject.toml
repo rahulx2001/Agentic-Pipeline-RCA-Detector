@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=69.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pipeline-rca"
+version = "0.1.0"
+description = "Bounded dbt pipeline failure RCA and validated patch controller with Postgres sandbox verification"
+readme = "README.md"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+  "dbt-core>=1.8.0,<2.0.0",
+  "dbt-postgres>=1.8.0,<2.0.0",
+  "sqlglot>=25.0.0",
+  "google-genai>=1.0.0",
+  "pydantic>=2.7.0",
+  "psycopg[binary]>=3.1.0",
+  "pyyaml>=6.0.0",
+  "typer>=0.12.0",
+  "rich>=13.7.0",
+  "python-dotenv>=1.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0",
+]
+
+[project.scripts]
+rca = "pipeline_rca.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

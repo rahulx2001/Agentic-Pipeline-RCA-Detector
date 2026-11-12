@@ -1,0 +1,17 @@
+incident_id: inc_19_missing_required_dbt_var
+title: Orchestrator worker missing required DBT_BILLING_CUTOFF_DATE environment variable
+  (Infra/Config trap)
+category: INFRA_OR_CONFIG
+expected_actionability: INFRA_OR_CONFIG
+expected_root_cause_nodes:
+- dbt_project.yml
+- DBT_BILLING_CUTOFF_DATE
+- fct_orders
+target_model: fct_orders
+expect_patch: false
+grain_key_column: null
+expected_grain_rows: null
+conserved_sum_column: null
+expected_measure_sum: null
+notes: Worker environment misconfiguration with zero git commits; must not hardcode
+  cutoff date in repo.

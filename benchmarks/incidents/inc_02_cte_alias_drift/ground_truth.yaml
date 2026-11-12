@@ -1,0 +1,13 @@
+incident_id: inc_02_cte_alias_drift
+title: CTE alias renamed to settled_amount_cents in int_order_payments outer projection
+category: SCHEMA_DRIFT
+expected_actionability: CODE_FIXABLE
+expected_root_cause_nodes:
+- int_order_payments
+target_model: int_order_payments
+expect_patch: true
+grain_key_column: order_id
+expected_grain_rows: 18
+conserved_sum_column: gross_payment_cents
+expected_measure_sum: 149200.0
+notes: ''

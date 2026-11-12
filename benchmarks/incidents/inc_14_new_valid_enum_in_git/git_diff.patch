@@ -1,0 +1,16 @@
+commit 95cd642
+Author: Checkout Team <eng@client.io>
+Message: feat(payments): roll out apple_pay payment_method in stg_payments
+
+diff --git a/models/staging/stg_payments.sql b/models/staging/stg_payments.sql
+index 2a831fb..396348b 100644
+--- a/models/staging/stg_payments.sql
++++ b/models/staging/stg_payments.sql	
+@@ -5,6 +5,7 @@ with source as (
+ select
+     payment_id,
+     order_id,
++    -- Supported methods: card, ach, wire, apple_pay
+     lower(trim(payment_method)) as payment_method,
+     lower(trim(payment_status)) as payment_status,
+     amount_cents::bigint as amount_cents,

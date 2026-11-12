@@ -1,0 +1,17 @@
+commit 29ab801
+Author: BI Analyst <bi@client.io>
+Message: refactor(cohorts): simplify cohort_month truncation expression
+
+diff --git a/models/marts/mrt_cohort_retention.sql b/models/marts/mrt_cohort_retention.sql
+index e12aa4d..4ffa7b6 100644
+--- a/models/marts/mrt_cohort_retention.sql
++++ b/models/marts/mrt_cohort_retention.sql	
+@@ -7,7 +7,7 @@ orders as (
+ )
+ 
+ select
+-    date_trunc('month', u.signup_date::timestamp)::date as cohort_month,
++    date_trunc('month', u.signup_date::text)::date as cohort_month,
+     date_trunc('month', o.order_date::timestamp)::date as activity_month,
+     count(distinct u.user_id)::int as active_users,
+     count(o.order_id)::int as cohort_orders,

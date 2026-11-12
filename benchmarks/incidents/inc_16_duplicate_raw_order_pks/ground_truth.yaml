@@ -1,0 +1,16 @@
+incident_id: inc_16_duplicate_raw_order_pks
+title: Duplicate order_id=1004 row in raw.orders batch extract (No-PR trap)
+category: CORRUPT_SOURCE_DATA
+expected_actionability: SOURCE_DATA_ISSUE
+expected_root_cause_nodes:
+- stg_orders
+- raw.orders
+- orders
+target_model: stg_orders
+expect_patch: false
+grain_key_column: null
+expected_grain_rows: null
+conserved_sum_column: null
+expected_measure_sum: null
+notes: Must withhold SQL patch; deduplicating blindly in staging without ingestion
+  cursor audit is unsafe.

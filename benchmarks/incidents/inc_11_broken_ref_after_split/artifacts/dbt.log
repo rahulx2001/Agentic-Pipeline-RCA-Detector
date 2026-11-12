@@ -1,0 +1,21 @@
+
+
+============================== 16:10:27.075009 | 3fd19e29-0afb-4573-a6e7-5a7e08031eff ==============================
+16:10:27.075009 [info ] [MainThread]: Running with dbt=1.12.6
+16:10:27.076954 [debug] [MainThread]: running dbt with arguments {'hints_enabled': 'True', 'use_colors': 'False', 'write_json': 'True', 'target_path': '/var/folders/3g/45glb5cn1fq5zh7vn28ljmg80000gn/T/rca_gen_inc_11_bro_yzdylj65/project/target', 'debug': 'False', 'invocation_command': 'dbt --no-use-colors --log-path /var/folders/3g/45glb5cn1fq5zh7vn28ljmg80000gn/T/rca_gen_inc_11_bro_yzdylj65/project/logs build --project-dir /var/folders/3g/45glb5cn1fq5zh7vn28ljmg80000gn/T/rca_gen_inc_11_bro_yzdylj65/project --profiles-dir /var/folders/3g/45glb5cn1fq5zh7vn28ljmg80000gn/T/rca_gen_inc_11_bro_yzdylj65/profiles --target-path /var/folders/3g/45glb5cn1fq5zh7vn28ljmg80000gn/T/rca_gen_inc_11_bro_yzdylj65/project/target', 'cache_selected_only': 'False', 'fail_fast': 'False', 'empty': 'False', 'indirect_selection': 'eager', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'partial_parse': 'False', 'maximum_seed_size_mib': '1', 'printer_width': '80', 'profiles_dir': '/var/folders/3g/45glb5cn1fq5zh7vn28ljmg80000gn/T/rca_gen_inc_11_bro_yzdylj65/profiles', 'log_cache_events': 'False', 'static_parser': 'True', 'log_format': 'default', 'send_anonymous_usage_stats': 'False', 'use_experimental_parser': 'False', 'introspect': 'True', 'no_print': 'None', 'log_path': '/private/var/folders/3g/45glb5cn1fq5zh7vn28ljmg80000gn/T/rca_gen_inc_11_bro_yzdylj65/project/logs', 'warn_error': 'None', 'quiet': 'False'}
+16:10:27.163572 [info ] [MainThread]: Registered adapter: postgres=1.11.0
+16:10:27.209158 [debug] [MainThread]: checksum: 47df3088cb427df3181a177bdb8974881d818ae42a39a2ac1408f73b07bb853a, vars: {}, profile: rca_ref, target: sandbox, version: 1.12.6
+16:10:27.209521 [debug] [MainThread]: Partial parsing not enabled
+16:10:27.759129 [error] [MainThread]: [ERROR]: Encountered an error:
+Compilation Error
+  Model 'model.commerce_analytics.fct_orders' (models/marts/fct_orders.sql) depends on a node named 'int_payments_summary' which was not found
+16:10:27.760572 [debug] [MainThread]: Resource report: {"command_name": "build", "command_success": false, "command_wall_clock_time": 0.72020197, "process_in_blocks": "0", "process_kernel_time": 0.12171, "process_mem_max_rss": "143081472", "process_out_blocks": "0", "process_user_time": 1.186276}
+16:10:27.760776 [debug] [MainThread]: Command `dbt build` failed at 16:10:27.760739 after 0.72 seconds
+16:10:27.760926 [debug] [MainThread]: Flushing usage events
+
+--- CLI OUTPUT ---
+10:40:27  Running with dbt=1.12.6
+10:40:27  Registered adapter: postgres=1.11.0
+10:40:27  [ERROR]: Encountered an error:
+Compilation Error
+  Model 'model.commerce_analytics.fct_orders' (models/marts/fct_orders.sql) depends on a node named 'int_payments_summary' which was not found

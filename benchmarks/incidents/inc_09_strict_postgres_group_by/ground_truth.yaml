@@ -1,0 +1,14 @@
+incident_id: inc_09_strict_postgres_group_by
+title: Ungrouped order_status column added to fct_revenue_daily SELECT without GROUP
+  BY
+category: TYPE_OR_DIALECT
+expected_actionability: CODE_FIXABLE
+expected_root_cause_nodes:
+- fct_revenue_daily
+target_model: fct_revenue_daily
+expect_patch: true
+grain_key_column: null
+expected_grain_rows: null
+conserved_sum_column: net_revenue_cents
+expected_measure_sum: 157000.0
+notes: ''

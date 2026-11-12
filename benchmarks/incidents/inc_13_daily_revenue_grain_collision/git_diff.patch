@@ -1,0 +1,17 @@
+commit 82aa519
+Author: BI Analyst <bi@client.io>
+Message: refactor(revenue): shorten daily_grain_key hash input
+
+diff --git a/models/marts/fct_revenue_daily.sql b/models/marts/fct_revenue_daily.sql
+index db3dfaf..0f8ab64 100644
+--- a/models/marts/fct_revenue_daily.sql
++++ b/models/marts/fct_revenue_daily.sql	
+@@ -3,7 +3,7 @@ with orders as (
+ )
+ 
+ select
+-    md5(order_date::text || '|' || country_code) as daily_grain_key,
++    md5(order_date::text) as daily_grain_key,
+     order_date,
+     country_code,
+     count(*)::int as order_count,

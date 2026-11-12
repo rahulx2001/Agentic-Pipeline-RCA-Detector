@@ -1,0 +1,26 @@
+name: "commerce_analytics"
+version: "1.0.0"
+config-version: 2
+
+profile: "rca_ref"
+
+model-paths: ["models"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+seed-paths: ["dbt_seeds"]
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+vars:
+  billing_cutoff_date: "2026-12-31"
+
+models:
+  commerce_analytics:
+    staging:
+      +materialized: view
+    intermediate:
+      +materialized: view
+    marts:
+      +materialized: table

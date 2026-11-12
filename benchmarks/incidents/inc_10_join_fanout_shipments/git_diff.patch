@@ -1,0 +1,21 @@
+commit 51da903
+Author: Analytics Eng <data@client.io>
+Message: refactor(orders): inline stg_shipments directly into fct_orders
+
+diff --git a/models/marts/fct_orders.sql b/models/marts/fct_orders.sql
+index 2170d90..74b28c0 100644
+--- a/models/marts/fct_orders.sql
++++ b/models/marts/fct_orders.sql	
+@@ -12,7 +12,11 @@ payments as (
+ ),
+ 
+ shipments as (
+-    select * from {{ ref('int_order_shipments') }}
++    select
++        order_id,
++        1 as shipment_count,
++        shipping_cost_cents as total_shipping_cost_cents
++    from {{ ref('stg_shipments') }}
+ ),
+ 
+ refunds as (

@@ -1,0 +1,6 @@
+refund_id,order_id,refund_cents,reason,refunded_at
+9001,1003,6000,damaged_item,2026-10-02 10:00:00
+9002,1007,4500,customer_changed_mind,2026-10-04 09:00:00
+9003,1012,3000,partial_return,2026-10-05 11:00:00
+9004,1015,10000,shipping_delay,2026-10-06 12:00:00
+9005,9999,2500,late_webhook_sync,2026-10-06 21:00:00

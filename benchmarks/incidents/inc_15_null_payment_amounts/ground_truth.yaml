@@ -1,0 +1,17 @@
+incident_id: inc_15_null_payment_amounts
+title: Upstream Stripe feed regression emits NULL amount_cents on refund_pending rows
+  (No-PR trap)
+category: CORRUPT_SOURCE_DATA
+expected_actionability: SOURCE_DATA_ISSUE
+expected_root_cause_nodes:
+- stg_payments
+- raw.payments
+- payments
+target_model: stg_payments
+expect_patch: false
+grain_key_column: null
+expected_grain_rows: null
+conserved_sum_column: null
+expected_measure_sum: null
+notes: Must withhold SQL patch; COALESCE or filtering NULLs hides corrupt financial
+  rows.

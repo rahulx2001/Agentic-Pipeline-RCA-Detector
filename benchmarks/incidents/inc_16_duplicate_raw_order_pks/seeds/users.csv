@@ -1,0 +1,13 @@
+user_id,email,signup_date,country_code,plan_tier
+101,ava@acme.io,2026-08-04,US,enterprise
+102,liam@northstar.co.uk,2026-08-12,GB,pro
+103,noah@maple.ca,2026-08-19,CA,pro
+104,emma@rhein.de,2026-08-25,DE,enterprise
+105,olivia@summit.io,2026-09-02,US,free
+106,lucas@harbor.io,2026-09-09,US,pro
+107,mia@thames.co.uk,2026-09-14,GB,free
+108,ethan@alpine.de,2026-09-21,DE,pro
+109,sophia@pacific.io,2026-09-27,US,enterprise
+110,mason@aurora.ca,2026-10-01,CA,free
+111,isabella@beacon.io,2026-10-02,US,pro
+112,logan@clyde.co.uk,2026-10-03,GB,pro
